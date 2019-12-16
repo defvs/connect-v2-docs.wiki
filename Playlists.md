@@ -1,5 +1,9 @@
 # Single Playlist endpoint: ``/playlist/``
 
+Important notes:
+
+Playlists can have the same track from the same release multiple times, causing no issues whatsoever.
+
 ## Getting one playlist's info: GET ``/playlist/[playlistId]``
 
 ### Options
@@ -13,6 +17,8 @@ Returns a JSON containing a playlist object (see above)
 ## Getting a playlist complete tracklist: GET ``/playlist/[playlistId]/catalog``
 
 Similar to catalog GET, see above. Limit is capped at 50.
+
+# User playlists endpoint: ``/self/playlists``
 
 ## User's playlists: GET ``/self/playlists``
 
@@ -43,3 +49,51 @@ Returns a JSON object :
 - ``beginDate`` / ``endDate``: returns datetimes you sent (ISO 8601)
 - ``visibility``: unknwon
 - ``fields``: returns the fields filtering you sent
+
+## Create a playlist: POST ``/self/playlist``
+
+Create a new playlists from a JSON
+
+### JSON Parameters
+
+- ``name``: Playlist readable name
+- ``public``: Should the playlist be viewable by everyone ? *(boolean)*
+- ``tracks``: Array containing tracks. Every track is caracterized by it's releaseId and trackId:
+  - ``trackId``: ID of the track
+  - ``releaseId``: ID of the corresponding release (one track can have multiple releases)
+
+### Result
+
+- ``201 Created``: Playlist creation was succesful
+- ``400 Bad Request``: Unknown parameters, empty name, other issues encountered
+- ``404 Not Found``: Unknown playlist id.
+
+## Patching (aka editing) a playlist: PATCH ``/playlist/[playlistId]``
+
+Edit a playlist. Only add keys you need to modify. Note that to add tracks, you need to first get the current tracks, add the one you want to the array and patch with the final array.
+(what I mean is that patching will overwrite with what you send and not add data)
+
+### JSON Parameters
+
+- ``name``: To rename a playlist, optional if you don't want to edit.
+- ``public``: To change visibility
+- ``tracks``: Array containing tracks. Will overwrite the array in Monstercat's database, NOT adding what you sent.
+
+### Result
+
+- ``200 OK``: Operation succesful
+- ``400 Bad Request``: Unknown parameters, empty name, other issues encountered
+- ``404 Not Found``: Unknown playlist id.
+
+## Deleting a playlist: DELETE ``/playlist/[playlistId]``
+
+Marks a playlist for deletion. **No undo**.
+
+### Result
+
+- ``202 Accepted``: Playlist deletion accepted
+- ``404 Not Found``: Unknown playlist id, or already deleted.
+
+## Moving tracks in a playlist
+
+Use GET, change the order of the ``tracks`` array and PATCH it into the playlist.
