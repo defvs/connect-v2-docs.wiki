@@ -14,6 +14,6 @@ Returns a JSON containing a playlist object (see above)
 
 Similar to catalog GET, see above. Limit is capped at 50.
 
-# Getting your user playlist
+# Getting your user's playlists
 
 See `Self > Playlists`
