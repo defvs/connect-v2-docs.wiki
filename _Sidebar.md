@@ -24,10 +24,9 @@
   - [Gold Benefits](https://github.com/defvs/connect-v2-docs/wiki/Self#users-gold-benefits-get-selfbenefits-info)
   - [Whitelisted Channels](https://github.com/defvs/connect-v2-docs/wiki/Self#users-whitelisted-channels-aka-content-creator-licenses-get-selfwhitelists)
   - [Add Whitelisted Channel](https://github.com/defvs/connect-v2-docs/wiki/Self#add-new-whitelisted-channel-post-selfwhitelist)
-  - [User's Playlists](https://github.com/defvs/connect-v2-docs/wiki/Self#users-playlists-get-selfplaylists)
   - [Current Session info](https://github.com/defvs/connect-v2-docs/wiki/Self#current-session-info-get-selfsession)
 - [Playlists](https://github.com/defvs/connect-v2-docs/wiki/Playlists)
   - [Playlist info](https://github.com/defvs/connect-v2-docs/wiki/Playlists#getting-one-playlists-info-get-playlistplaylistid)
   - [Complete Playlist tracklist](https://github.com/defvs/connect-v2-docs/wiki/Playlists#getting-a-playlist-complete-tracklist-get-playlistplaylistidcatalog)
-  - [User's Playlists](https://github.com/defvs/connect-v2-docs/wiki/Self#users-playlists-get-selfplaylists)
+  - [User's Playlists](https://github.com/defvs/connect-v2-docs/wiki/Playlists#users-playlists-get-selfplaylists)
 - TODO
