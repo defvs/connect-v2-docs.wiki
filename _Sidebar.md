@@ -1,4 +1,4 @@
-## Table of contents
+# Table of contents
 
 - [Home](https://github.com/defvs/connect-v2-docs/wiki)
 - [Global objects](https://github.com/defvs/connect-v2-docs/wiki/Global-JSON-Objects)
@@ -29,4 +29,7 @@
   - [Playlist info](https://github.com/defvs/connect-v2-docs/wiki/Playlists#getting-one-playlists-info-get-playlistplaylistid)
   - [Complete Playlist tracklist](https://github.com/defvs/connect-v2-docs/wiki/Playlists#getting-a-playlist-complete-tracklist-get-playlistplaylistidcatalog)
   - [User's Playlists](https://github.com/defvs/connect-v2-docs/wiki/Playlists#users-playlists-get-selfplaylists)
+  - [Create](https://github.com/defvs/connect-v2-docs/wiki/Playlists#create-a-playlist-post-selfplaylist)
+  - [Edit](https://github.com/defvs/connect-v2-docs/wiki/Playlists#patching-aka-editing-a-playlist-patch-playlistplaylistid)
+  - [Delete](https://github.com/defvs/connect-v2-docs/wiki/Playlists#deleting-a-playlist-delete-playlistplaylistid)
 - TODO
