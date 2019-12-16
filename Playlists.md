@@ -1,8 +1,6 @@
-# Single Playlist endpoint: ``/playlist/``
+**Important notes:**
 
-Important notes:
-
-Playlists can have the same track from the same release multiple times, causing no issues whatsoever.
+**Playlists can have the same track from the same release multiple times, causing no issues whatsoever.**
 
 ## Getting one playlist's info: GET ``/playlist/[playlistId]``
 
@@ -18,9 +16,7 @@ Returns a JSON containing a playlist object (see above)
 
 Similar to catalog GET, see above. Limit is capped at 50.
 
-# User playlists endpoint: ``/self/playlists``
-
-## User's playlists: GET ``/self/playlists``
+## Get your User's playlists: GET ``/self/playlists``
 
 Returns the user created playlist with some information and the IDs of the included tracks
 
@@ -97,3 +93,17 @@ Marks a playlist for deletion. **No undo**.
 ## Moving tracks in a playlist
 
 Use GET, change the order of the ``tracks`` array and PATCH it into the playlist.
+
+## Downloading a playlist: GET ``/playlist/[playlistId]/download``
+
+/!\ Multipart playlist download is different. Every 50 tracks should be a multipart download. In that case, use the corresponding ``page``, ``skip`` and ``limit`` options.
+
+### Options
+
+- ``format``: File format, can be ``mp3_320``, ``wav``, ``flac``
+
+All three should be used for multipart downloads:
+
+- ``page``: Page number, is equal to ``(skip / 50) + 1``
+- ``limit``: To only download next X tracks. Max is 50.
+- ``skip``: Skip X tracks, making the first track to be downloaded N. ``X + 1``
