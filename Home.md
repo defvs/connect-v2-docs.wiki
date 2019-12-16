@@ -1,5 +1,5 @@
 # Monstercat Connect v2 API Documentation
-## Not endorsed by Monstercat; community-driven. We hope that @Vindexus will give you a detailed and official version soon 😄 
+## Not endorsed by Monstercat; community-driven. We hope that @Vindexus will give us a detailed and official version soon 😄 
 
 _**(This is a WIP)**_
 
