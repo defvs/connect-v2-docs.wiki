@@ -71,3 +71,39 @@ See [User's playlists](https://github.com/defvs/connect-v2-docs/wiki/Playlists#u
 ## Current session info: GET ``/self/session``
 
 _(TODO: add response)_
+
+# Changing user settings
+
+## Display Name, Full Name, Location, Birthday: PUT ``/self``
+
+All fields should be sent. Only password can be left empty if not changed.
+
+### JSON Parameters
+
+- ``name``: Nickname (or Display Name)
+- ``realName``: Full Name
+- ``googleMapsPlaceId``: ID from Google Maps API of your Location
+- ``password``: new password for user. Leave empty to NOT edit.
+- ``birthday``: ISO 8601 datetime, ``**YYYY**-**MM**-**DD**T00:00:00.00Z``
+
+### Result
+
+- ``200 OK``: Request succesful
+- ``400 Bad Request``: Missing fields, empty fields, other errors.
+
+## Prefered Download Format, Default Playlist Visibility, Licensable settings: PUT ``/self``
+
+All fields should be sent.
+
+### JSON Parameters
+
+- ``settings``: Top level object
+  - ``playlistPublicByDefault``: Boolean, should playlists be visible (public = true) by default?
+  - ``hideNonLicensableTracks``: Should unlicensable tracks be hidden from requests?
+  - ``blockNonLicensableTracks``: Should unlicensable tracks be blocked from playing?
+  - ``preferredDownloadFormat``: Prefered download format, can be ``mp3_320``, ``wav`` or ``flac``.
+
+### Result
+
+- ``200 OK``: Request succesful
+- ``400 Bad Request``: Missing fields, empty fields, other errors.
