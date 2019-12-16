@@ -17,6 +17,11 @@ Returns a JSON object containing some user infos and settings
 - ``placeName`` / ``placeNameFull``: place name you entered in your profile
 - ``realName``: real user's full name as defined in profile
 - ``settings``: object containing user's settings
+  - ``_id``: internal ID
+  - ``hideNonLicensableTracks``: Should non-licensable track be hidden to the user ?
+  - ``blockNonLicensableTracks``: Completely skip any non-licensable track that gets played.
+  - ``playlistPublicByDefault``: Are created playlist without ``public`` tag public by default ?
+  - ``preferredDownloadFormat``: Default format for downloading without specifiying one. Can be ``mp3_320``, ``wav``, ``flac``
 - ``subscriptionOpts``: complex object containing provider IDs and email opt-ins
 - ``twoFactorState``: is 2FA enabled on the account ?
 - ``updatedAt``: ISO 3901 datetime of last update
