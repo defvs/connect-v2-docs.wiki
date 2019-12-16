@@ -41,4 +41,5 @@ _**(This is a WIP)**_
   - [Create](https://github.com/defvs/connect-v2-docs/wiki/Playlists#create-a-playlist-post-selfplaylist)
   - [Edit](https://github.com/defvs/connect-v2-docs/wiki/Playlists#patching-aka-editing-a-playlist-patch-playlistplaylistid)
   - [Delete](https://github.com/defvs/connect-v2-docs/wiki/Playlists#deleting-a-playlist-delete-playlistplaylistid)
+  - [Download](https://github.com/defvs/connect-v2-docs/wiki/Playlists#downloading-a-playlist-get-playlistplaylistiddownload)
 - TODO
