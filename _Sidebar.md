@@ -25,6 +25,8 @@
   - [Whitelisted Channels](https://github.com/defvs/connect-v2-docs/wiki/Self#users-whitelisted-channels-aka-content-creator-licenses-get-selfwhitelists)
   - [Add Whitelisted Channel](https://github.com/defvs/connect-v2-docs/wiki/Self#add-new-whitelisted-channel-post-selfwhitelist)
   - [Current Session info](https://github.com/defvs/connect-v2-docs/wiki/Self#current-session-info-get-selfsession)
+  - [Change Nick/Name/Location/Birthday/Password](https://github.com/defvs/connect-v2-docs/wiki/Self#display-name-full-name-location-birthday-put-self)
+  - [Change Download Format/Default Playlist Visibility/Licensable skip/hide](https://github.com/defvs/connect-v2-docs/wiki/Self#prefered-download-format-default-playlist-visibility-licensable-settings-put-self)
 - [Playlists](https://github.com/defvs/connect-v2-docs/wiki/Playlists)
   - [Playlist info](https://github.com/defvs/connect-v2-docs/wiki/Playlists#getting-one-playlists-info-get-playlistplaylistid)
   - [Complete Playlist tracklist](https://github.com/defvs/connect-v2-docs/wiki/Playlists#getting-a-playlist-complete-tracklist-get-playlistplaylistidcatalog)
