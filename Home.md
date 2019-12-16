@@ -1,4 +1,42 @@
 # Monstercat Connect v2 API Documentation
 ## Not endorsed by Monstercat; community-driven. We hope that @Vindexus will give you a detailed and official version soon 😄 
 
-(This is a WIP)
+_**(This is a WIP)**_
+
+> Please do not abuse the API functions such as streaming to illegaly download tracks. First, the audio is crappy, second, you don't want the API to go down because of your actions, do you? If the answer is yes, go to hell. Monstercat and Vindexus are kind enough to let us play with it to create great software, please keep it like that.
+
+> Also don't do too much requests, no DDoS, so everyone can enjoy the service.
+
+## Table of contents
+
+- [Home](https://github.com/defvs/connect-v2-docs/wiki)
+- [Global objects](https://github.com/defvs/connect-v2-docs/wiki/Global-JSON-Objects)
+  - [Artist](https://github.com/defvs/connect-v2-docs/wiki/Global-JSON-Objects#artist-object)
+  - [Release](https://github.com/defvs/connect-v2-docs/wiki/Global-JSON-Objects#release-object)
+  - [Track](https://github.com/defvs/connect-v2-docs/wiki/Global-JSON-Objects#track-object)
+  - [Playlist](https://github.com/defvs/connect-v2-docs/wiki/Global-JSON-Objects#playlist-object)
+  - [Error](https://github.com/defvs/connect-v2-docs/wiki/Global-JSON-Objects#error-object)
+- [Catalog](https://github.com/defvs/connect-v2-docs/wiki/Catalog)
+  - [Browse Catalog](https://github.com/defvs/connect-v2-docs/wiki/Catalog#browse-catalog-get-catalogbrowse)
+  - [Catalog filters](https://github.com/defvs/connect-v2-docs/wiki/Catalog#get-catalog-filters-get-catalogfilters)
+- [Releases](https://github.com/defvs/connect-v2-docs/wiki/Releases)
+  - [Get Release](https://github.com/defvs/connect-v2-docs/wiki/Releases#getting-a-single-release-get-releasereleaseid)
+  - [Get Coverart](https://github.com/defvs/connect-v2-docs/wiki/Releases#getting-coverart-get-releasereleaseidcover)
+  - [Streaming](https://github.com/defvs/connect-v2-docs/wiki/Releases#streaming-track-from-the-api-get-releasereleaseidtrack-streamtrackid)
+  - [Downloading Release](https://github.com/defvs/connect-v2-docs/wiki/Releases#downloading-whole-release-as-a-zip-get-releasereleaseiddownload)
+  - [Downloading Track](https://github.com/defvs/connect-v2-docs/wiki/Releases#downloading-a-track-individually-with-gold-get-releasereleaseidtrack-downloadtrackid)
+  - [Listing all Releases](https://github.com/defvs/connect-v2-docs/wiki/Releases#browsing-releases-get-releases)
+- [Self](https://github.com/defvs/connect-v2-docs/wiki/Self)
+  - [User Info](https://github.com/defvs/connect-v2-docs/wiki/Self#user-informations-get-self)
+  - [Email Opt-ins](https://github.com/defvs/connect-v2-docs/wiki/Self#users-email-subscriptions-get-selfsubscriptions)
+  - [Social IDs](https://github.com/defvs/connect-v2-docs/wiki/Self#users-socials-get-selfsocial-signins)
+  - [Gold Benefits](https://github.com/defvs/connect-v2-docs/wiki/Self#users-gold-benefits-get-selfbenefits-info)
+  - [Whitelisted Channels](https://github.com/defvs/connect-v2-docs/wiki/Self#users-whitelisted-channels-aka-content-creator-licenses-get-selfwhitelists)
+  - [Add Whitelisted Channel](https://github.com/defvs/connect-v2-docs/wiki/Self#add-new-whitelisted-channel-post-selfwhitelist)
+  - [User's Playlists](https://github.com/defvs/connect-v2-docs/wiki/Self#users-playlists-get-selfplaylists)
+  - [Current Session info](https://github.com/defvs/connect-v2-docs/wiki/Self#current-session-info-get-selfsession)
+- [Playlists](https://github.com/defvs/connect-v2-docs/wiki/Playlists)
+  - [Playlist info](https://github.com/defvs/connect-v2-docs/wiki/Playlists#getting-one-playlists-info-get-playlistplaylistid)
+  - [Complete Playlist tracklist](https://github.com/defvs/connect-v2-docs/wiki/Playlists#getting-a-playlist-complete-tracklist-get-playlistplaylistidcatalog)
+  - [User's Playlists](https://github.com/defvs/connect-v2-docs/wiki/Self#users-playlists-get-selfplaylists)
+- TODO
