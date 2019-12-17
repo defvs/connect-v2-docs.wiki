@@ -107,3 +107,40 @@ All fields should be sent.
 
 - ``200 OK``: Request succesful
 - ``400 Bad Request``: Missing fields, empty fields, other errors.
+
+# Two-Factor Auth
+
+## Enable 2FA: POST ``/self/two-factor``
+
+Starts the process to enable 2FA on your account.
+
+### JSON Parameters
+
+- ``countryCode``: The country code of your phone number (starts with a +)
+- ``number``: The rest of your phone number
+
+### Result
+
+- ``204 No Content``: Request successful
+- ``500 Internal Server Error``: Returns an Error JSON Object, see [Error](https://github.com/defvs/connect-v2-docs/wiki/Global-JSON-Objects#error-object).
+
+## Confirm 2FA: POST ``/self/two-factor/confirm``
+
+Final step in adding 2FA to your account.
+
+### JSON Parameters
+
+- ``token``: The 2FA token from your Authy app
+
+### Result
+
+- ``200 OK``: Request successful
+- ``500 Internal Server Error``: Returns an Error JSON Object, see [Error](https://github.com/defvs/connect-v2-docs/wiki/Global-JSON-Objects#error-object).
+
+## Disable 2FA: POST ``/self/two-factor/disable``
+
+Disables 2FA or cancels the setup of 2FA from your account.
+
+### Result
+
+- ``200 OK``: Request successful
