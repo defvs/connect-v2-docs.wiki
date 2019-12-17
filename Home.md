@@ -50,3 +50,8 @@ _**(This is a WIP)**_
   - [2FA](https://github.com/defvs/connect-v2-docs/wiki/Log-in-out-and-session#2fa-login--i-need-a-tester-for-this-i-do-not-have-2fa)
 - TODO
 
+## Contributors:
+
+_Feel free to add your name if you have edited / helped us with the wiki_
+
+- [Tonkku](https://github.com/tonkku107)
