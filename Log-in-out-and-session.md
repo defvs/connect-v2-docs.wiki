@@ -38,7 +38,7 @@ Authorize using a JSON containing a 2FA token.
 - ``204 No Content``: Login succesful
 - ``500 Internal Server Error``: Probably wrong token. Returns an Error JSON Object, see [Error](https://github.com/defvs/connect-v2-docs/wiki/Global-JSON-Objects#error-object).
 
-## Resend 2FA token: ``/signin/token/resend``
+## Resend 2FA token: POST ``/signin/token/resend``
 
 Resends a notification to your Authy app to get your 2FA token.
 
