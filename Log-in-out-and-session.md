@@ -25,7 +25,7 @@ Logs you out, changing your connect.sid to a non-linked one (no account, not log
 
 - Always ``204 No Content``, whether you were logged out or already not logged in.
 
-## 2FA Login: POST ``/signin/token``
+## 2FA Authorization: POST ``/signin/token``
 
 Authorize using a JSON containing a 2FA token.
 
