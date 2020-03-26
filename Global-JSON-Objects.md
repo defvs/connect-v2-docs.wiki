@@ -10,12 +10,15 @@
 
 - ``artistsTitle``: unknown, doesn't return anything yet ??
 - ``catalogId``: Monstercat's readable release ID (MCEPxxx; MCSxxx etc...)
+- ``downloadable``
+- ``genrePrimary`` / ``genreSecondary``
 - ``id``: Internal unique ID
+- ``inEarlyAccess``
 - ``releaseDate``: ISO 8601 date/time (UTC-5) of release. Includes timezone.
-- ``tags``: numeric array containing strings which defines the release.
+- ``streamable``
 - ``title``: Human readable string containing the release title
 - ``type``: Single, EP, LP...
-- ``upc``: Product code (barcode) for the release
+- ``version``: Unnused
 
 # Track object
 
