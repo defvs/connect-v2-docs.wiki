@@ -1,6 +1,6 @@
 # Checking ONE Release: Endpoint ``/release``
 
-## Getting a single release: GET ``/release/[releaseId]``
+## Getting a single release: GET ``/catalog/release/[catalogId]``
 
 ### Options
 
