@@ -33,7 +33,7 @@ Returns an MP3 file for streaming the track.
 
 - ``format``: can be ``mp3_320``, ``flac``, ``wav``. There is backward compatibility with old mp3 bitrates which redirects to ``mp3_320``.
 
-## Downloading a track individually with Gold: GET ``/release/[releaseId]/track-download/[trackId]
+## Downloading a track individually with Gold: GET ``/release/[releaseId]/track-download/[trackId]``
 
 ### Options
 
