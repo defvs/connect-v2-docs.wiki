@@ -8,7 +8,7 @@
 
 # Release object
 
-- ``artistsTitle``: unknown, doesn't return anything yet ??
+- ``artistsTitle``: Human readable artists String
 - ``catalogId``: Monstercat's readable release ID (MCEPxxx; MCSxxx etc...)
 - ``downloadable``
 - ``genrePrimary`` / ``genreSecondary``
