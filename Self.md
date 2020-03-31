@@ -83,7 +83,9 @@ All fields should be sent. Only password can be left empty if not changed.
 - ``name``: Nickname (or Display Name)
 - ``realName``: Full Name
 - ``googleMapsPlaceId``: ID from Google Maps API of your Location
-- ``password``: new password for user. Leave empty to NOT edit.
+- ``oldPassword``: old password if you plan on changing it
+- ``newPassword``: new password for user. Leave empty to NOT edit.
+- ``newPasswordConfirm``: needs to be the same as newPassword.
 - ``birthday``: ISO 8601 datetime, ``**YYYY**-**MM**-**DD**T00:00:00.00Z``
 
 ### Result
