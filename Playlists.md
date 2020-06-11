@@ -93,6 +93,20 @@ This will add one track to the end of a playlist
 - ``400 Bad Request``: Unknown parameters, empty name, other issues encountered
 - ``404 Not Found``: Unknown playlist id.
 
+## Removing a record from a playlist: DELETE ``/playlist/[playlistId]/record``
+
+This will remove one track from a playlist
+
+### JSON Parameters
+
+- A playlist record object of the track you wish to remove.
+
+### Result
+
+- ``204 No Content``: Operation succesful
+- ``400 Bad Request``: Unknown parameters, empty name, other issues encountered
+- ``404 Not Found``: Unknown playlist id.
+
 ## Editing multiple records of a playlist: PUT ``/playlist/[playlistId]/records``
 
 Used to reorder tracks. This will overwrite the tracks in a playlist with what you send.
