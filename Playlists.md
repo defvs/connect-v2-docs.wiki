@@ -64,7 +64,7 @@ Create a new playlists from a JSON
 - ``400 Bad Request``: Unknown parameters, empty name, other issues encountered
 - ``404 Not Found``: Unknown playlist id.
 
-## Patching (aka editing) a playlist: PATCH ``/playlist/[playlistId]``
+## Editing a playlist: PATCH ``/playlist/[playlistId]``
 
 Edit a playlist. Only add keys you need to modify.
 
@@ -79,10 +79,23 @@ Edit a playlist. Only add keys you need to modify.
 - ``400 Bad Request``: Unknown parameters, empty name, other issues encountered
 - ``404 Not Found``: Unknown playlist id.
 
-## Editing records of a playlist: PUT ``/playlist/[playlistId]/records``
+## Adding a record to a playlist: PATCH ``/playlist/[playlistId]/record``
 
-Note that to add tracks, you need to first get the current tracks, add the one you want to the array and send the final array.
-(what I mean is that this will overwrite with what you send and not add data)
+This will add one track to the end of a playlist
+
+### JSON Parameters
+
+- A playlist record object.
+
+### Result
+
+- ``204 No Content``: Operation succesful
+- ``400 Bad Request``: Unknown parameters, empty name, other issues encountered
+- ``404 Not Found``: Unknown playlist id.
+
+## Editing multiple records of a playlist: PUT ``/playlist/[playlistId]/records``
+
+Used to reorder tracks. This will overwrite the tracks in a playlist with what you send.
 
 ### JSON Parameters
 
