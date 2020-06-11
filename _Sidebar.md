@@ -35,6 +35,7 @@
   - [Create](https://github.com/defvs/connect-v2-docs/wiki/Playlists#create-a-playlist-post-selfplaylist)
   - [Edit](https://github.com/defvs/connect-v2-docs/wiki/Playlists#editing-a-playlist-patch-playlistplaylistid)
   - [Add record](https://github.com/defvs/connect-v2-docs/wiki/Playlists#adding-a-record-to-a-playlist-patch-playlistplaylistidrecord)
+  - [Remove record](https://github.com/defvs/connect-v2-docs/wiki/Playlists#removing-a-record-from-a-playlist-delete-playlistplaylistidrecord)
   - [Edit records](https://github.com/defvs/connect-v2-docs/wiki/Playlists#editing-multiple-records-of-a-playlist-put-playlistplaylistidrecords)
   - [Delete](https://github.com/defvs/connect-v2-docs/wiki/Playlists#deleting-a-playlist-delete-playlistplaylistid)
   - [Download](https://github.com/defvs/connect-v2-docs/wiki/Playlists#downloading-a-playlist-get-playlistplaylistiddownload)
