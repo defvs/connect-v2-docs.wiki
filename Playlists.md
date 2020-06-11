@@ -66,18 +66,31 @@ Create a new playlists from a JSON
 
 ## Patching (aka editing) a playlist: PATCH ``/playlist/[playlistId]``
 
-Edit a playlist. Only add keys you need to modify. Note that to add tracks, you need to first get the current tracks, add the one you want to the array and patch with the final array.
-(what I mean is that patching will overwrite with what you send and not add data)
+Edit a playlist. Only add keys you need to modify.
 
 ### JSON Parameters
 
 - ``name``: To rename a playlist, optional if you don't want to edit.
 - ``public``: To change visibility
-- ``tracks``: Array containing tracks. Will overwrite the array in Monstercat's database, NOT adding what you sent.
 
 ### Result
 
 - ``200 OK``: Operation succesful
+- ``400 Bad Request``: Unknown parameters, empty name, other issues encountered
+- ``404 Not Found``: Unknown playlist id.
+
+## Editing records of a playlist: PUT ``/playlist/[playlistId]/records``
+
+Note that to add tracks, you need to first get the current tracks, add the one you want to the array and send the final array.
+(what I mean is that this will overwrite with what you send and not add data)
+
+### JSON Parameters
+
+- Array of playlist record objects. ``sort`` is optional and can be derived from the order in the array.
+
+### Result
+
+- ``204 No Content``: Operation succesful
 - ``400 Bad Request``: Unknown parameters, empty name, other issues encountered
 - ``404 Not Found``: Unknown playlist id.
 
@@ -89,10 +102,6 @@ Marks a playlist for deletion. **No undo**.
 
 - ``202 Accepted``: Playlist deletion accepted
 - ``404 Not Found``: Unknown playlist id, or already deleted.
-
-## Moving tracks in a playlist
-
-Use GET, change the order of the ``tracks`` array and PATCH it into the playlist.
 
 ## Downloading a playlist: GET ``/playlist/[playlistId]/download``
 
