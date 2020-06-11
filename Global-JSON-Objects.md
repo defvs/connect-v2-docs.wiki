@@ -46,7 +46,7 @@
 
 - ``deleted``: is the playlist in deletion state ?
 - ``createdAt``: ISO 8601 datetime of creation without timezone and finished with ``Z``
-- ``_id``: internal unique id
+- ``id``: ID of the playlist
 - ``public``: is the playlist viewable by someone else than you ?
 - ``myLibrary``: is the playlist a my library collection (upcoming feature)
 - ``numRecords``: amount of tracks in the playlist
