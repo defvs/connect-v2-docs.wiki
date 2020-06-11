@@ -48,13 +48,15 @@
 - ``createdAt``: ISO 8601 datetime of creation without timezone and finished with ``Z``
 - ``_id``: internal unique id
 - ``public``: is the playlist viewable by someone else than you ?
-- ``myLibrary``: unknown
-- ``tracks``: numeric array with release and track ids. Doesn't contain much, you can either grab release per release or use catalog browsing and providing a playlist ID.
-  - ``releaseId`` / ``trackId``: unique IDs
-  - ``oldReleaseId`` / ``oldTrackId``: IDs corresponding to API v1.
+- ``myLibrary``: is the playlist a my library collection (upcoming feature)
+- ``numRecords``: amount of tracks in the playlist
 - ``name``: Playlist name
 - ``updatedAt``: ISO 8601 datetime recording the latest playlist update
 - ``userId``: unique ID identifying the user that created the playlist
+
+# Playlist record object
+- ``trackId`` / ``releaseId``: track and release IDs respectively
+- ``sort``: 0-based index of the record in the playlist 
 
 # Error object
 
