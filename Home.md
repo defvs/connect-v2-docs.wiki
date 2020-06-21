@@ -54,8 +54,11 @@ _**(This is a WIP)**_
   - [2FA](https://github.com/defvs/connect-v2-docs/wiki/Log-in-out-and-session#2fa-login--i-need-a-tester-for-this-i-do-not-have-2fa)
 - TODO
 
+**Note:** The baseURL of the API is `https://connect.monstercat.com/v2/`. All paths in this doc are relative to that URL (unless noted otherwise).
+
 ## Contributors:
 
 _Feel free to add your name if you have edited / helped us with the wiki_
 
 - [Tonkku](https://github.com/tonkku107)
+- [Swiftb0y](https://github.com/swiftb0y)
