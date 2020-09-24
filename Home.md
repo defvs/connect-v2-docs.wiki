@@ -56,6 +56,10 @@ _**(This is a WIP)**_
 
 **Note:** The baseURL of the API is `https://connect.monstercat.com/v2/`. All paths in this doc are relative to that URL (unless noted otherwise).
 
+## API Wrappers
+
+  - .NET Wrapper by [Insire](https://github.com/Insire): https://github.com/Insire/MonstercatNet
+
 ## Contributors:
 
 _Feel free to add your name if you have edited / helped us with the wiki_
