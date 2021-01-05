@@ -1,6 +1,6 @@
 The API uses a Cookie to authenticate you. Once logged-in, you will receive a ``connect.sid`` cookie which you will need to store and send with each request for your session to be authenticated.
 
-``connect.sid`` is under the ``connect.monstercat.com`` domain. It has 180 days expiration from its creation, so can be used for quite a while. It is HttpOnly and not Secure.
+``cid`` is under the ``connect.monstercat.com`` domain. It lasts a month from its creation. It is HttpOnly and Secure with SameSite=None.
 
 ## Login: POST ``/signin``
 
