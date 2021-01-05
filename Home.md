@@ -3,7 +3,7 @@
 
 _**(This is a WIP)**_
 
-> Please do not abuse the API functions such as streaming to illegaly download tracks. First, the audio is crappy, second, you don't want the API to go down because of your actions, do you? If the answer is yes, go to hell. Monstercat and Vindexus are kind enough to let us play with it to create great software, please keep it like that.
+> Please do not abuse the API functions such as streaming to illegaly download tracks. First, the audio is crappy, second, you don't want the API to go down because of your actions, do you? If the answer is yes, go to hell. Monstercat are kind enough to let us play with it to create great software, please keep it like that.
 
 > Also don't do too much requests, no DDoS, so everyone can enjoy the service.
 
