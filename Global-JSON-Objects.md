@@ -34,41 +34,53 @@
 - ``trackId`` / ``releaseId``: track and release IDs respectively
 - ``sort``: 0-based index of the record in the playlist 
 
-# Release object
+# Release Object
+| Field           | Type                  | Description                                            |
+|-----------------|-----------------------|--------------------------------------------------------|
+| ArtistsTitle    | string                | Human readable artists string                          |
+| Brand?          | string                | The brand the release belongs to                       |
+| CatalogId       | string                | The catalog ID of the release                          |
+| Description     | string                | Description of the release                             |
+| Downloadable?   | boolean               | Whether the release can be downloaded with Gold        |
+| GenrePrimary?   | string                | Primary genre of the release                           |
+| GenreSecondary? | string                | The subgenre of the release                            |
+| Id              | string                | The unique ID of the release                           |
+| InEarlyAccess?  | boolean               | Whether the release is currently in Gold Early Access  |
+| Links?          | array of link objects | Links on this release                                  |
+| ReleaseDate     | ISO8601 timestamp     | The release date of the release                        |
+| Streamable?     | boolean               | Whether the release can be streamed on the site/player |
+| Tags?           | ?array of strings     | The tags of the release                                |
+| Title           | string                | The title of the release                               |
+| Type            | string                | The type of the release (Single, EP, Album, etc)       |
+| UPC?            | string                | The UPC code of the release                            |
+| Version         | string                | The version of the release (shown in parentheses)      |
+| YoutubeUrl?     | string                | The youtube video for the release (currently unused)   |
 
-- ``artistsTitle``: Human readable artists String
-- ``catalogId``: Monstercat's readable release ID (MCEPxxx; MCSxxx etc...)
-- ``downloadable``
-- ``genrePrimary`` / ``genreSecondary``
-- ``id``: Internal unique ID
-- ``inEarlyAccess``
-- ``releaseDate``: ISO 8601 date/time (UTC-5) of release. Includes timezone.
-- ``streamable``
-- ``title``: Human readable string containing the release title
-- ``type``: Single, EP, LP...
-- ``version``: Unnused
-
-# Track object
-
-- ``artists``: numeric array containing artists linked to the track entry. Also contains the remixers, vocalists...
-  - see Artist object
-- ``artistsTitle``: Human-readable artist field *(String)*
-- ``bpm``: Beats per minute *(Integer)*
-- ``creatorFriendly``: Is track allowed for licensing ? *(boolean)*
-- ``debutDate``: ISO 8601 date/time (UTC-5) of release. Timezone is after time, formatted like ``+/-hh:mm`` *(%yyyy-%mm-%ddT%hh:%mm:%ss%+/-timezonehh:timezonemm)*
-- ``downloadable``: Is track currently downloadable or in gold preview ? *(boolean)*
-- ``duration``: track length in seconds *(integer)*
-- ``explicit``: if the track contains swear words *(boolean)*
-- ``genrePrimary`` / ``genreSecondary``: Genre strings, ``genrePrimary`` is mostly Dance, while ``genreSecondary`` represents genres like DnB, Electro... *(String)*
-- ``id``: unique track identifier
-- ``inEarlyAccess``: is the track reserved to gold ?
-- ``isrc``: international release ID, ISO 3901.
-- ``release``: Object, which is the release that contains this track.
-  - see Release object
-- ``streamable``: Can track be played through the API ?
-- ``tags``: numeric array containing strings which defines the track.
-- ``tracknumber``: Track numbering in the corresponding release
-- ``version``: can include remixes, VIP, Acoustic...
+# Track Object
+| Field           | Type                          | Description                                                 |
+|-----------------|-------------------------------|-------------------------------------------------------------|
+| Artists         | array of track artist objects | The artists that produced the track                         |
+| ArtistsTitle    | string                        | Human readable artists string                               |
+| BPM             | integer                       | The track's BPM                                             |
+| Brand           | string                        | The brand the track belongs to                              |
+| BrandId         | integer                       | The ID of the brand                                         |
+| CreatorFriendly | boolean                       | Whether the track is available for Content Creator licenses |
+| DebutDate       | ISO8601 timestamp             | The first release date of the track                         |
+| Downloadable    | boolean                       | Whether the track can be downloaded with Gold               |
+| Duration        | integer                       | The duration of the track in seconds                        |
+| Explicit        | boolean                       | Whether the track is explicit                               |
+| GenrePrimary    | string                        | Primary genre of the track                                  |
+| GenreSecondary  | string                        | The subgenre of the track                                   |
+| ISRC            | string                        | The ISRC code of the track                                  |
+| Id              | string                        | The unique ID of the track                                  |
+| InEarlyAccess   | boolean                       | Whether the track is currently in Gold Early Access         |
+| PlaylistSort    | integer                       | The index of the track in a playlist                        |
+| Release         | release object                | The release the track belongs to                            |
+| Streamable      | boolean                       | Whether the track can be streamed on the site/player        |
+| Tags            | ?array of strings             | The tags for the track                                      |
+| Title           | string                        | The title of the track                                      |
+| TrackNumber     | integer                       | The track number of the track in a release                  |
+| Version         | string                        | The version of the track (shown in parentheses)             |
 
 # Track Artist Object
 | Field  | Type    | Description                                  |
