@@ -1,4 +1,4 @@
-# Monstercat Connect v2 API Documentation
+# Monstercat API Documentation
 ## Not endorsed by Monstercat; community-driven.
 
 _**(This is a WIP)**_
@@ -55,7 +55,7 @@ _**(This is a WIP)**_
   - [2FA](https://github.com/defvs/connect-v2-docs/wiki/Log-in-out-and-session#2fa-login--i-need-a-tester-for-this-i-do-not-have-2fa)
 - TODO
 
-**Note:** The baseURL of the API is `https://connect.monstercat.com/v2/`. All paths in this doc are relative to that URL (unless noted otherwise).
+**Note:** The baseURL of the API is `https://www.monstercat.com/api/`. All paths in this doc are relative to that URL (unless noted otherwise).
 
 ## API Wrappers
 
