@@ -1,24 +1,48 @@
-# Endpoint: ``/catalog/``
+## Browse Catalog
+**GET** `/catalog/browse`
 
-## Browse Catalog: GET ``/catalog/browse``
+Browse and search tracks in the catalog.
 
-Returns a JSON which represents tracks in the catalog, in reverse chronological order (newest first).
+### Query String Params
+| Field           | Type              | Default | Description                                           |
+|-----------------|-------------------|---------|-------------------------------------------------------|
+| limit           | integer           | 100     | Amount of tracks to return                            |
+| offset          | integer           | 0       | Amount of tracks to skip                              |
+| search          | string            | N/A     | The search terms                                      |
+| sort            | string            | -date   | Field to sort by. Prefix with `-` for descending      |
+| nogold          | boolean           | false   | Whether to hide tracks in Gold Early Access           |
+| onlyReleased    | boolean           | true    | Whether to only display released tracks (staff only?) |
+| brands          | array of integers | N/A     | Brand IDs to filter for                               |
+| genres          | array of strings  | N/A     | Genres to filter for                                  |
+| types           | array of strings  | N/A     | Release types to filter for                           |
+| tags            | array of strings  | N/A     | Tags to filter for                                    |
+| creatorFriendly | boolean           | N/A     | Whether to filter for creator safe or unsafe tracks   |
 
-### Options
+### Response
+| Field    | Type                   | Description                                |
+|----------|------------------------|--------------------------------------------|
+| Data     | array of track objects | The results of the query                   |
+| Limit    | integer                | The limit used                             |
+| NotFound | null                   | Unused in this endpoint                    |
+| Offset   | integer                | The offset used                            |
+| Total    | integer                | The total amount of results for the search |
 
-- ``limit``: amount of tracks to retreive. Max is 50
-- ``skip``: offset request by track count
-- Field filtering: you can filter by certain field types, for example only EPs with ``type=EP``.
-- Filtering: you can filter by ``types``, ``genres``, ``creatorfriendly`` and ``tags``, delimited by colons for multiple tags.
+## Get Catalog filters
+**GET** `/catalog/filters`
 
-### Result
+Responds with dropdown values for the catalog browser.
 
-Json object :
+### Response
+| Field  | Type                   | Description   |
+|--------|------------------------|---------------|
+| Brands | array of brand objects | Brand options |
+| Genres | array of strings       | Genre options |
+| Tags   | array of strings       | Tag options   |
+| Types  | array of strings       | Type options  |
 
-- ``limit``: returns the limit you asked, or the maximum if you asked too much
-- ``results``: numeric array containing all the tracks
-  - see Track object
-
-## Get Catalog filters: GET ``/catalog/filters``
-
-Returns genre, types and tags list for filtering the catalog browse.
+#### Brand Object
+| Field  | Type    | Description                 |
+|--------|---------|-----------------------------|
+| Active | boolean | Whether the brand is active |
+| Id     | integer | The ID of the brand         |
+| Title  | string  | The name of the brand       |
