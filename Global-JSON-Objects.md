@@ -18,21 +18,30 @@
 | URL      | string | The url this link leads to      |
 | Platform | string | The platform this link leads to |
 
-# Playlist object
+# Playlist Object
+| Field            | Type              | Description                              |
+|------------------|-------------------|------------------------------------------|
+| Archived         | boolean           | Whether the playlist is archived         |
+| BackgroundFileId | string            | ID of the background image asset         |
+| CreatedAt        | ISO8601 timestamp | When the playlist was created            |
+| Description      | string            | The description of the playlist          |
+| Id               | string            | The unique ID of the playlist            |
+| IsPublic         | boolean           | Whether the playlist is public           |
+| Items            | null              | The items in the playlist (always null)  |
+| MyLibrary        | boolean           | Whether this is a user's library         |
+| NumRecords       | integer           | The amount of tracks in the playlist     |
+| TileFileId       | string            | ID of the tile image asset               |
+| Title            | string            | The title of the playlist                |
+| UpdatedAt        | ISO8601 timestamp | When the playlist was last updated       |
+| UserId           | string            | The ID of the user who owns the playlist |
 
-- ``deleted``: is the playlist in deletion state ?
-- ``createdAt``: ISO 8601 datetime of creation without timezone and finished with ``Z``
-- ``id``: ID of the playlist
-- ``public``: is the playlist viewable by someone else than you ?
-- ``myLibrary``: is the playlist a my library collection (upcoming feature)
-- ``numRecords``: amount of tracks in the playlist
-- ``name``: Playlist name
-- ``updatedAt``: ISO 8601 datetime recording the latest playlist update
-- ``userId``: unique ID identifying the user that created the playlist
-
-# Playlist record object
-- ``trackId`` / ``releaseId``: track and release IDs respectively
-- ``sort``: 0-based index of the record in the playlist 
+# Playlist Item Object
+| Field      | Type    | Description                                 |
+|------------|---------|---------------------------------------------|
+| PlaylistId | string  | The ID of the playlist this item belongs to |
+| ReleaseId  | string  | The ID of the release the track belongs to  |
+| Sort       | integer | The index of the item in the playlist       |
+| TrackId    | string  | The ID of the track this item refers to     |
 
 # Release Object
 | Field           | Type                  | Description                                            |
