@@ -4,20 +4,20 @@
 Browse and search tracks in the catalog.
 
 ### Query String Params
-| Field           | Type              | Default | Description                                           |
-|-----------------|-------------------|---------|-------------------------------------------------------|
-| limit           | integer           | 100     | Amount of tracks to return (max 100)                  |
-| offset          | integer           | 0       | Amount of tracks to skip                              |
-| search          | string            | N/A     | The search terms                                      |
-| sort            | string            | -date   | Field to sort by. Prefix with `-` for descending      |
-| nogold          | boolean           | false   | Whether to hide tracks in Gold Early Access           |
-| onlyReleased    | boolean           | true    | Whether to only display released tracks (staff only?) |
-| brands          | array of integers | N/A     | Brand IDs to filter for                               |
-| genres          | array of strings  | N/A     | Genres to filter for                                  |
-| types           | array of strings  | N/A     | Release types to filter for                           |
-| tags            | array of strings  | N/A     | Tags to filter for                                    |
-| creatorFriendly | boolean           | N/A     | Whether to filter for creator safe or unsafe tracks   |
-| releaseId       | string            | N/A     | Filter for tracks in a specific release               |
+| Field            | Type              | Default | Description                                           |
+|------------------|-------------------|---------|-------------------------------------------------------|
+| limit?           | integer           | 100     | Amount of tracks to return (max 100)                  |
+| offset?          | integer           | 0       | Amount of tracks to skip                              |
+| search?          | string            | N/A     | The search terms                                      |
+| sort?            | string            | -date   | Field to sort by. Prefix with `-` for descending      |
+| nogold?          | boolean           | false   | Whether to hide tracks in Gold Early Access           |
+| onlyReleased?    | boolean           | true    | Whether to only display released tracks (staff only?) |
+| brands?          | array of integers | N/A     | Brand IDs to filter for                               |
+| genres?          | array of strings  | N/A     | Genres to filter for                                  |
+| types?           | array of strings  | N/A     | Release types to filter for                           |
+| tags?            | array of strings  | N/A     | Tags to filter for                                    |
+| creatorFriendly? | boolean           | N/A     | Whether to filter for creator safe or unsafe tracks   |
+| releaseId?       | string            | N/A     | Filter for tracks in a specific release               |
 
 ### Response
 | Field    | Type                   | Description                                |
