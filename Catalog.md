@@ -17,6 +17,7 @@ Browse and search tracks in the catalog.
 | types           | array of strings  | N/A     | Release types to filter for                           |
 | tags            | array of strings  | N/A     | Tags to filter for                                    |
 | creatorFriendly | boolean           | N/A     | Whether to filter for creator safe or unsafe tracks   |
+| releaseId       | string            | N/A     | Filter for tracks in a specific release               |
 
 ### Response
 | Field    | Type                   | Description                                |
