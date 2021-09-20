@@ -1,56 +1,70 @@
-# Checking ONE Release: Endpoint ``/release``
+## Browse releases
+**GET** `/releases`
 
-## Getting a single release: GET ``/catalog/release/[catalogId]``
+Browse and search releases.
 
-### Options
+### Query String Params
+| Field   | Type    | Default | Description                                      |
+|---------|---------|---------|--------------------------------------------------|
+| limit?  | integer | 50      | Amount of releases to return (max 50)            |
+| offset? | integer | 0       | Amount of releases to skip                       |
+| search? | string  | N/A     | The search terms                                 |
+| sort?   | string  | -date   | Field to sort by. Prefix with `-` for descending |
 
-Probably field filtering
+### Response
+| Field           | Type                     | Description                                |
+|-----------------|--------------------------|--------------------------------------------|
+| Releases        | object                   | Object with the results                    |
+| Releases.Data   | array of release objects | The results of the query                   |
+| Releases.Limit  | integer                  | The limit used                             |
+| Releases.Offset | integer                  | The offset used                            |
+| Releases.Total  | integer                  | The total amount of results for the search |
 
-### Result
+## Get a release
+**GET** `/catalog/release/{Release.CatalogId}`
 
-- ``related``: numeric array containing related releases
-- ``release``: the requested release object
-  - see Release object
-- ``tracks``: numeric array with all the tracks in the requested release
-  - see Track object
+### Query String Params
+| Field   | Type   | Default   | Description                                     |
+|---------|--------|-----------|-------------------------------------------------|
+| idType? | string | catalogId | The type of ID used. No other valid types known |
 
-## Getting coverart: GET ``/release/[releaseId]/cover``
+### Response
+| Field   | Type                   | Description               |
+|---------|------------------------|---------------------------|
+| Release | release object         | The release               |
+| Tracks  | array of track objects | The tracks in the release |
 
-Returns cover for the release provided. Currently a 307 Redirect to AWS.
+## Get release cover art
+**GET** `https://www.monstercat.com/release/{Release.CatalogId}/cover`
 
-### Options
+Redirects to the cover image or a fallback image. This endpoint does not fall into the usual base url.
 
-- ``image_width``: Final size of the cover file
-- ``fallbackUrl``: will redirect to this URL if cover fails to load
+### Query String Params
+| Field  | Type    | Default | Description                      |
+|--------|---------|---------|--------------------------------- |
+| width? | integer | 512     | The width to resize the image to |
 
-## Streaming track from the API: GET ``/release/[releaseId]/track-stream/[trackId]``
+## Stream a track
+**GET** `/release/{Release.id}/track-stream/{Track.id}`
 
-Returns an MP3 file for streaming the track.
+Redirects to a streamable MP3 file for the track.
 
-## Downloading whole release as a .zip: GET ``/release/[releaseId]/download``
+## Download a release
+**GET** `/release/{Release.id}/download`
 
-### Options
+Redirects to a downloadable zip file for the release. Requires a Gold membership.
 
-- ``format``: can be ``mp3_320``, ``flac``, ``wav``. There is backward compatibility with old mp3 bitrates which redirects to ``mp3_320``.
+### Query String Params
+| Field  | Type   | Description                                          |
+|--------|--------|------------------------------------------------------|
+| format | string | The preferred audio file format (mp3_320, flac, wav) |
 
-## Downloading a track individually with Gold: GET ``/release/[releaseId]/track-download/[trackId]``
+## Download a track
+GET `/release/{Release.id}/track-download/{Track.id}`
 
-### Options
+Redirects to a downloadable audio file for the track. Requires a Gold membership.
 
-- ``format``: can be ``mp3_320``, ``flac``, ``wav``. There is backward compatibility with old mp3 bitrates which redirects to ``mp3_320``.
-
-___
-
-# Listing all Releases: ``/releases``
-
-## Browsing releases: GET ``/releases``
-
-### Options
-
-- ``limit`` & ``skip``
-
-### Result
-
-- ``results``: numeric array containing Release objects
-- ``total``: Total number of releases in the database
-- ``limit`` / ``skip``: you should start knowing those.
+### Query String Params
+| Field  | Type   | Description                                          |
+|--------|--------|------------------------------------------------------|
+| format | string | The preferred audio file format (mp3_320, flac, wav) |
