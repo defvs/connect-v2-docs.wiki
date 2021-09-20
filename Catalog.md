@@ -6,7 +6,7 @@ Browse and search tracks in the catalog.
 ### Query String Params
 | Field           | Type              | Default | Description                                           |
 |-----------------|-------------------|---------|-------------------------------------------------------|
-| limit           | integer           | 100     | Amount of tracks to return                            |
+| limit           | integer           | 100     | Amount of tracks to return (max 100)                  |
 | offset          | integer           | 0       | Amount of tracks to skip                              |
 | search          | string            | N/A     | The search terms                                      |
 | sort            | string            | -date   | Field to sort by. Prefix with `-` for descending      |
