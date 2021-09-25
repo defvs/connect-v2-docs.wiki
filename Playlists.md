@@ -1,145 +1,143 @@
-**Important notes:**
+## Get user's playlists
+**GET** `/playlists`
 
-**Playlists can have the same track from the same release multiple times, causing no issues whatsoever.**
+Browse the user's playlists. Requires authentication cookie.
 
-## Getting one playlist's info: GET ``/playlist/[playlistId]``
+### Query String Params
+| Field      | Type    | Default | Description                                                                |
+|------------|---------|---------|----------------------------------------------------------------------------|
+| limit?     | integer | 100     | Amount of playlists to return                                              |
+| offset?    | integer | 0       | Amount of playlists to skip                                                |
+| fields?    | string  | N/A     | Comma separated string of fields to include. Seems to do nothing currently |
+| mylibrary? | integer | 0       | Boolean as an integer for whether to include user's My Library playlist    |
+| archived?  | integer | 0       | Boolean as an integer for whether to include archived playlists            |
 
-### Options
+### Response
+| Field            | Type                      | Description                                                                |
+|------------------|---------------------------|----------------------------------------------------------------------------|
+| Playlists        | object                    | Object containing the results                                              |
+| Playlists.Count  | integer                   | The amount of playlists returned                                           |
+| Playlists.Data   | array of playlist objects | The playlists returned                                                     |
+| Playlists.Fields | object                    | The query string params used in an object. Values are strings in an array. |
+| Playlists.Limit  | integer                   | The limit used                                                             |
+| Playlists.Offset  | integer                   | The offset used                                                            |
+| Playlists.Total   | integer                   | The total amount of results that the filtering provides                    |
 
-- Probably field filtering
+## Get a playlist
+**GET** `/playlist/{Playlist.Id}`
 
-### Result
+Gets a playlist's metadata
 
-Returns a JSON containing a playlist object (see above)
+### Response
 
-## Getting a playlist complete tracklist: GET ``/playlist/[playlistId]/catalog``
+| Field    | Type            | Description  |
+|----------|-----------------|--------------|
+| Playlist | playlist object | The playlist |
 
-Similar to catalog GET, see above. Limit is capped at 50.
+## Get playlist tracks
+**GET** `/playlist/{Playlist.Id}/catalog`
 
-## Get your User's playlists: GET ``/self/playlists``
+Browse and search tracks in the playlist.
 
-Returns the user created playlist with some information and the IDs of the included tracks
+### Query String Params
+| Field            | Type              | Default  | Description                                           |
+|------------------|-------------------|----------|-------------------------------------------------------|
+| limit?           | integer           | 100      | Amount of tracks to return (max 100)                  |
+| offset?          | integer           | 0        | Amount of tracks to skip                              |
+| search?          | string            | N/A      | The search terms                                      |
+| sort?            | string            | playlist | Field to sort by. Prefix with `-` for descending.     |
+| nogold?          | boolean           | false    | Whether to hide tracks in Gold Early Access           |
+| onlyReleased?    | boolean           | true     | Whether to only display released tracks (staff only?) |
+| brands?          | array of integers | N/A      | Brand IDs to filter for                               |
+| genres?          | array of strings  | N/A      | Genres to filter for                                  |
+| types?           | array of strings  | N/A      | Release types to filter for                           |
+| tags?            | array of strings  | N/A      | Tags to filter for                                    |
+| creatorFriendly? | boolean           | N/A      | Whether to filter for creator safe or unsafe tracks   |
+| releaseId?       | string            | N/A      | Filter for tracks in a specific release               |
 
-### Options
+### Response
+| Field    | Type                           | Description                                            |
+|----------|--------------------------------|--------------------------------------------------------|
+| Data     | array of track objects         | The results of the query                               |
+| Limit    | integer                        | The limit used                                         |
+| NotFound | array of playlist item objects | The playlist items that weren't found from the catalog |
+| Offset   | integer                        | The offset used                                        |
+| Total    | integer                        | The total amount of results for the search             |
 
-- ``sort``: still unknown
-- ``beginDate`` / ``endDate``: unknown
-- Fields filtering : You can only ask for some fields using ``fields=a,b,c``
-- ``search``: unknown
-- ``limit`` and ``offset`` as per other requests
+## Create a playlist
+**POST** `/playlist`
 
-### Result
+Creates a new playlist. Requires authentication cookie.
 
-Returns a JSON object :
+### JSON Params
+A partial playlist object including the fields you want to set instead of defaults (such as `Title` and `Description`)
 
-- ``results``: numeric array containing all resulted playlists
-  - see playlist object
-- ``archived``: Is the playlist archived ?
-- ``count``: number of playlists returned
-- ``labelId``: unknown
-- ``limit``: returns the limit you sent, or 100 (max) if not present or over max.
-- ``offset``: returns the offset you sent
-- ``search``: returns the search string you sent
-- ``total``: number of playlists returned, difference with count still unknown.
-- ``sort``: returns the sorting type you sent
-- ``beginDate`` / ``endDate``: returns datetimes you sent (ISO 8601)
-- ``visibility``: unknwon
-- ``fields``: returns the fields filtering you sent
+### Response
+| Field | Type   | Description                             |
+|-------|--------|-----------------------------------------|
+| Id    | string | The ID of the playlist that was created |
 
-## Create a playlist: POST ``/self/playlist``
+## Edit a playlist
+**POST** `/playlist/{Playlist.Id}`
 
-Create a new playlists from a JSON
-
-### JSON Parameters
-
-- ``name``: Playlist readable name
-- ``public``: Should the playlist be viewable by everyone ? *(boolean)*
-- ``tracks``: Array containing tracks. Every track is caracterized by it's releaseId and trackId:
-  - ``trackId``: ID of the track
-  - ``releaseId``: ID of the corresponding release (one track can have multiple releases)
-
-### Result
-
-- ``201 Created``: Playlist creation was succesful
-- ``400 Bad Request``: Unknown parameters, empty name, other issues encountered
-- ``404 Not Found``: Unknown playlist id.
-
-## Editing a playlist: PATCH ``/playlist/[playlistId]``
-
-Edit a playlist. Only add keys you need to modify.
-
-### JSON Parameters
-
-- ``name``: To rename a playlist, optional if you don't want to edit.
-- ``public``: To change visibility
-
-### Result
-
-- ``200 OK``: Operation succesful
-- ``400 Bad Request``: Unknown parameters, empty name, other issues encountered
-- ``404 Not Found``: Unknown playlist id.
-
-## Adding a record to a playlist: PATCH ``/playlist/[playlistId]/record``
-
-This will add one track to the end of a playlist
-
-### JSON Parameters
-
-- A playlist record object.
-
-### Result
-
-- ``204 No Content``: Operation succesful
-- ``400 Bad Request``: Unknown parameters, empty name, other issues encountered
-- ``404 Not Found``: Unknown playlist id.
-
-## Removing a record from a playlist: DELETE ``/playlist/[playlistId]/record``
-
-This will remove one track from a playlist
+Edits a playlist. Requires authentication cookie.
 
 ### JSON Parameters
+A partial playlist object with the fields you want to replace (such as `Title` and `Description`)
 
-- A playlist record object of the track you wish to remove.
+### Response
+The modified playlist object
 
-### Result
+## Add items to a playlist
+**POST** `/playlist/{Playlist.Id}/add`
 
-- ``204 No Content``: Operation succesful
-- ``400 Bad Request``: Unknown parameters, empty name, other issues encountered
-- ``404 Not Found``: Unknown playlist id.
+Adds tracks to the playlist. Requires authentication cookie.
 
-## Editing multiple records of a playlist: PUT ``/playlist/[playlistId]/records``
+### JSON Params
+| Field | Type                           | Description                     |
+|-------|--------------------------------|---------------------------------|
+| Items | array of playlist item objects | The items to add to a playlist  |
 
-Used to reorder tracks. This will overwrite the tracks in a playlist with what you send.
+## Remove items from a playlist
+**POST** `/playlist/{Playlist.Id}/remove`
 
-### JSON Parameters
+Removes tracks from a playlist. Requires authentication cookie.
 
-- Array of playlist record objects. ``sort`` is optional and can be derived from the order in the array.
+### JSON Params
+| Field | Type                           | Description                          |
+|-------|--------------------------------|--------------------------------------|
+| Items | array of playlist item objects | The items to remove from a playlist  |
 
-### Result
+## Modify a playlist item
+**POST** `/playlist/{Playlist.Id}/modify-item`
 
-- ``204 No Content``: Operation succesful
-- ``400 Bad Request``: Unknown parameters, empty name, other issues encountered
-- ``404 Not Found``: Unknown playlist id.
+Used to reorder tracks. Requires authentication cookie.
 
-## Deleting a playlist: DELETE ``/playlist/[playlistId]``
+### Query String Params
+| Field | Type   | Description              |
+|-------|--------|--------------------------|
+| type  | string | The type of modification |
 
-Marks a playlist for deletion. **No undo**.
+The only modification type currently known is `to` which reorders a track.
 
-### Result
+### JSON Params
+| Field  | Type                 | Description                     |
+|--------|----------------------|---------------------------------|
+| MoveTo | integer              | The index to move the item to   |
+| Record | playlist item object | The item to modify              |
 
-- ``202 Accepted``: Playlist deletion accepted
-- ``404 Not Found``: Unknown playlist id, or already deleted.
+## Delete a playlist
+**POST** `/playlist/{Playlist.Id}/delete`
 
-## Downloading a playlist: GET ``/playlist/[playlistId]/download``
+Deletes a playlist. Requires authentication cookie.
 
-/!\ Multipart playlist download is different. Every 50 tracks should be a multipart download. In that case, use the corresponding ``page``, ``skip`` and ``limit`` options.
+## Download a playlist
+**GET** `/playlist/{Playlist.Id}/download`
 
-### Options
+Redirects to a downloadable zip file for the playlist. Requires a Gold membership.
 
-- ``format``: File format, can be ``mp3_320``, ``wav``, ``flac``
-
-All three should be used for multipart downloads:
-
-- ``page``: Page number, is equal to ``(skip / 50) + 1``
-- ``limit``: To only download next X tracks. Max is 50.
-- ``skip``: Skip X tracks, making the first track to be downloaded N. ``X + 1``
+### Query String Params
+| Field   | Type    | Default | Description                                          |
+|---------|---------|---------|------------------------------------------------------|
+| format  | string  | N/A     | The preferred audio file format (mp3_320, flac, wav) |
+| offset? | integer | 0       | Amount of tracks to skip (Note: limit is always 100) |
