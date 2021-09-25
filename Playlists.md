@@ -118,13 +118,18 @@ Used to reorder tracks. Requires authentication cookie.
 |-------|--------|--------------------------|
 | type  | string | The type of modification |
 
-The only modification type currently known is `to` which reorders a track.
+Modification types are:
+- `add` - adds an item
+- `remove` - removes an item
+- `up` - moves an item up by one
+- `down` - moves an item down by one
+- `to` - moves an item to a specific index
 
 ### JSON Params
-| Field  | Type                 | Description                     |
-|--------|----------------------|---------------------------------|
-| MoveTo | integer              | The index to move the item to   |
-| Record | playlist item object | The item to modify              |
+| Field   | Type                 | Description                                            |
+|---------|----------------------|--------------------------------------------------------|
+| MoveTo? | integer              | The index to move the item to when using the `to` type |
+| Record  | playlist item object | The item to modify                                     |
 
 ## Delete a playlist
 **POST** `/playlist/{Playlist.Id}/delete`
@@ -141,3 +146,14 @@ Redirects to a downloadable zip file for the playlist. Requires a Gold membershi
 |---------|---------|---------|------------------------------------------------------|
 | format  | string  | N/A     | The preferred audio file format (mp3_320, flac, wav) |
 | offset? | integer | 0       | Amount of tracks to skip (Note: limit is always 100) |
+
+## Get playlist tile image
+**GET** `/playlist/{Playlist.Id}/tile`
+
+Redirects to the tile image for the playlist.
+
+
+## Get playlist background image
+**GET** `/playlist/{Playlist.Id}/background`
+
+Redirects to the tile image for the playlist.
