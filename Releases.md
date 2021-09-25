@@ -24,9 +24,9 @@ Browse and search releases.
 **GET** `/catalog/release/{Release.CatalogId}`
 
 ### Query String Params
-| Field   | Type   | Default   | Description                                     |
-|---------|--------|-----------|-------------------------------------------------|
-| idType? | string | catalogId | The type of ID used. No other valid types known |
+| Field   | Type   | Default   | Description                                |
+|---------|--------|-----------|--------------------------------------------|
+| idType? | string | catalogId | The type of ID used. `catalogId` or `uuid` |
 
 ### Response
 | Field   | Type                   | Description               |
