@@ -152,8 +152,17 @@ Redirects to a downloadable zip file for the playlist. Requires a Gold membershi
 
 Redirects to the tile image for the playlist.
 
+### Query String Params
+| Field  | Type    | Description                      |
+|--------|---------|--------------------------------- |
+| width? | integer | The width to resize the image to |
 
 ## Get playlist background image
 **GET** `/playlist/{Playlist.Id}/background`
 
-Redirects to the tile image for the playlist.
+Redirects to the background image for the playlist.
+
+### Query String Params
+| Field  | Type    | Description                      |
+|--------|---------|--------------------------------- |
+| width? | integer | The width to resize the image to |
