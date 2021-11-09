@@ -1,15 +1,15 @@
 The API uses a Cookie to authenticate you. Once logged-in, you will receive a `cid` cookie which you will need to store and send with each request for your session to be authenticated.
 
-`cid` is under the `connect.monstercat.com` domain. It lasts a month from its creation. It is HttpOnly and Secure with SameSite=None.
+`cid` is under the `www.monstercat.com` domain. It lasts a month from its creation. It is HttpOnly and Secure with SameSite=None.
 
-## Login: POST `/signin`
+## Login: POST `/sign-in`
 
 Login using a JSON containing username and password
 
 ### JSON Parameters
 
-- `email`: User login email
-- `password`: cleartext version of the password. Please send using HTTPS for security, and don't log it in clear, thank you.
+- `Email`: User login email
+- `Password`: cleartext version of the password. Please send using HTTPS for security, and don't log it in clear, thank you.
 
 ### Result
 
@@ -17,7 +17,7 @@ Login using a JSON containing username and password
 - `209`: 2FA required
 - `500 Internal Server Error`: Probably wrong credentials. Returns an Error JSON Object, see [Error](https://github.com/defvs/connect-v2-docs/wiki/Global-JSON-Objects#error-object).
 
-## Logout: POST `/signout`
+## Logout: POST `/sign-out`
 
 Logs you out, changing your connect.sid to a non-linked one (no account, not logged in).
 
