@@ -7,6 +7,12 @@ _**(This is a WIP)**_
 
 > Also don't do too much requests, no DDoS, so everyone can enjoy the service.
 
+## NEW API Changes
+
+- Log-in and Log-out endpoints changed. Log-in payload changed.
+- Session information is now at ``/me``
+- tbd
+
 ## Table of contents
 
 - [Home](https://github.com/defvs/connect-v2-docs/wiki)
