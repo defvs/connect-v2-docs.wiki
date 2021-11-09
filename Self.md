@@ -1,30 +1,27 @@
-# Endpoint: ``/self/``
+# Endpoint: ``/me``
 
-## User informations: GET ``/self``
+## User informations: GET ``/me``
 
 Returns a JSON object containing some user infos and settings
 
 ### Result
+- ``Settings``: object containing user's settings
+  - ``HideUnlicensableTracks``: Should non-licensable track be hidden to the user ?
+  - ``BlockUnlicensableTracks``: Completely skip any non-licensable track that gets played.
+  - ``PlaylistPublicDefault``: Are created playlist without ``public`` tag public by default ?
+  - ``PreferredFormat``: Default format for downloading without specifiying one. Can be ``mp3_320``, ``wav``, ``flac``
+  - ``AutoEnableStreamerMode``
+- ``User``: Stores a lot of information about the user. Most importantly:
+  - ``Id``: User UID
+  - ``FirstName`` and ``LastName``
+  - ``Email``
+  - ``EmailVerificationStatus``
+  - ``HasGold``: Does the user have gold?
+  - There are more less important fields, feel free to add them if you have some time.
 
-- ``birthday``: ISO 3901 datetime of birth. Always at 00:00:00 time.
-- ``created``: ISO 3901 datetime of account creation
-- ``discordId``: unique discord API ID for gold role
-- ``email``: user's email address
-- ``goldService``: is the user Gold ?
-- ``googleMapsPlaceId``: related to your place name.
-- ``lastSeen``: last login time
-- ``name``: Username
-- ``placeName`` / ``placeNameFull``: place name you entered in your profile
-- ``realName``: real user's full name as defined in profile
-- ``settings``: object containing user's settings
-  - ``_id``: internal ID
-  - ``hideNonLicensableTracks``: Should non-licensable track be hidden to the user ?
-  - ``blockNonLicensableTracks``: Completely skip any non-licensable track that gets played.
-  - ``playlistPublicByDefault``: Are created playlist without ``public`` tag public by default ?
-  - ``preferredDownloadFormat``: Default format for downloading without specifiying one. Can be ``mp3_320``, ``wav``, ``flac``
-- ``subscriptionOpts``: complex object containing provider IDs and email opt-ins
-- ``twoFactorState``: is 2FA enabled on the account ?
-- ``updatedAt``: ISO 3901 datetime of last update
+***
+
+# DEPRECATED/DELETED/NOT UP-TO-DATE
 
 ## User's email subscriptions: GET ``/self/subscriptions``
 
