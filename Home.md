@@ -63,6 +63,7 @@ _**(This is a WIP)**_
   - [Get licenses](https://github.com/defvs/connect-v2-docs/wiki/Me#get-licenses)
   - [Remove license](https://github.com/defvs/connect-v2-docs/wiki/Me#remove-license)
   - [Remove video claims](https://github.com/defvs/connect-v2-docs/wiki/Me#remove-video-claims)
+  - [Generate discount code](https://github.com/defvs/connect-v2-docs/wiki/Me#generate-discount-code)
 - [Login / Logout](https://github.com/defvs/connect-v2-docs/wiki/Log-in-out-and-session)
   - [Login](https://github.com/defvs/connect-v2-docs/wiki/Log-in-out-and-session#login-post-signin)
   - [Logout](https://github.com/defvs/connect-v2-docs/wiki/Log-in-out-and-session#logout-post-signout)
