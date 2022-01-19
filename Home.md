@@ -45,20 +45,13 @@ _**(This is a WIP)**_
   - [Delete a playlist](https://github.com/defvs/connect-v2-docs/wiki/Playlists#delete-a-playlist)
   - [Get playlist tile image](https://github.com/defvs/connect-v2-docs/wiki/Playlists#get-playlist-tile-image)
   - [Get playlist background image](https://github.com/defvs/connect-v2-docs/wiki/Playlists#get-playlist-background-image)
-- [Self](https://github.com/defvs/connect-v2-docs/wiki/Self)
-  - [User Info](https://github.com/defvs/connect-v2-docs/wiki/Self#user-informations-get-self)
-  - [Email Opt-ins](https://github.com/defvs/connect-v2-docs/wiki/Self#users-email-subscriptions-get-selfsubscriptions)
-  - [Social IDs](https://github.com/defvs/connect-v2-docs/wiki/Self#users-socials-get-selfsocial-signins)
-  - [Gold Benefits](https://github.com/defvs/connect-v2-docs/wiki/Self#users-gold-benefits-get-selfbenefits-info)
-  - [Whitelisted Channels](https://github.com/defvs/connect-v2-docs/wiki/Self#users-whitelisted-channels-aka-content-creator-licenses-get-selfwhitelists)
-  - [Add Whitelisted Channel](https://github.com/defvs/connect-v2-docs/wiki/Self#add-new-whitelisted-channel-post-selfwhitelist)
-  - [Current Session info](https://github.com/defvs/connect-v2-docs/wiki/Self#current-session-info-get-selfsession)
-  - [Change Nick/Name/Location/Birthday/Password](https://github.com/defvs/connect-v2-docs/wiki/Self#display-name-full-name-location-birthday-put-self)
-  - [Change Download Format/Default Playlist Visibility/Licensable skip/hide](https://github.com/defvs/connect-v2-docs/wiki/Self#prefered-download-format-default-playlist-visibility-licensable-settings-put-self)
+- [Me](https://github.com/defvs/connect-v2-docs/wiki/Me)
+  - [Get user info](https://github.com/defvs/connect-v2-docs/wiki/Me#get-user-info)
 - [Login / Logout](https://github.com/defvs/connect-v2-docs/wiki/Log-in-out-and-session)
   - [Login](https://github.com/defvs/connect-v2-docs/wiki/Log-in-out-and-session#login-post-signin)
   - [Logout](https://github.com/defvs/connect-v2-docs/wiki/Log-in-out-and-session#logout-post-signout)
   - [2FA](https://github.com/defvs/connect-v2-docs/wiki/Log-in-out-and-session#2fa-login--i-need-a-tester-for-this-i-do-not-have-2fa)
+- [CDX](https://github.com/defvs/connect-v2-docs/wiki/CDX)
 - TODO
 
 **Note:** The baseURL of the API is `https://www.monstercat.com/api/`. All paths in this doc are relative to that URL (unless noted otherwise).
