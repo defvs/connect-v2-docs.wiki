@@ -12,6 +12,14 @@ Get information about the currently signed in user.
 | Settings | settings object | User's saved settings for the player      |
 | User     | user object     | User information                          |
 
+## Change settings
+POST `/me/settings`
+
+Set saved player settings.
+
+### JSON Params
+Partial settings object with the changes you want to make.
+
 ***
 
 # DEPRECATED/DELETED/NOT UP-TO-DATE
