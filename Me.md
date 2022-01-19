@@ -12,63 +12,6 @@ Get information about the currently signed in user.
 | Settings | settings object | User's saved settings for the player      |
 | User     | user object     | User information                          |
 
-#### Settings object
-| Field                   | Type    | Description                                                        |
-|-------------------------|---------|--------------------------------------------------------------------|
-| AutoEnableStreamerMode  | boolean | Automatically enable creator safe mode when streaming (Streamlabs) |
-| BlockUnlicensableTracks | boolean | Block unlicensable tracks from playing (creator safe mode)         |
-| HideUnlicensableTracks  | boolean | Hide unlicensable tracks from view (creator safe mode)             |
-| PlaylistPublicDefault   | boolean | Make new playlists public by default                               |
-| PreferredFormat         | string  | Format used to download tracks                                     |
-
-#### User object
-| Field                   | Type              | Description                                              |
-|-------------------------|-------------------|----------------------------------------------------------|
-| Archived                | boolean           | Has the user been archived                               |
-| Attributes.events       | boolean           | Get "Event announcements & info" notifications           |
-| Attributes.goldPerks    | boolean           | Get "Future gold updates & features" notifications       |
-| Attributes.merch        | boolean           | Get "Shop discounts & promotions" notifications          |
-| Attributes.news         | boolean           | Get "Monstercat news and special offers" notifications   |
-| AutoSaySong             | boolean           | Automatically display the currently playing song in chat |
-| Birthday?               | ISO8601 timestamp | User's birthday                                          |
-| City?                   | string            | User's city                                              |
-| Continent?              | string            | user's continent                                         |
-| Country?                | string            | User's country                                           |
-| CreatedAt               | ISO8601 timestamp | When the user's account was created                      |
-| Email                   | string            | User's email                                             |
-| EmailVerificationStatus | string            | User's email verification status                         |
-| Features                | array             | Unknown array about features the user has                |
-| FirstName               | string            | User's first name                                        |
-| FreeGold                | boolean           | Whether the user has a free gold subscription            |
-| FreeGoldAt              | ISO8601 timestamp | When the user was granted free gold                      |
-| FreeGoldReason          | string            | The reason the user has been granted free gold           |
-| GivenDownloadAccess     | boolean           | Whether the user has download access outside of gold     |
-| GoogleMapsPlaceId       | string            | Google maps ID for the user's location                   |
-| HasDownload             | boolean           | Whether the user has download access                     |
-| HasGold                 | boolean           | Whether the user has gold                                |
-| HasPassword             | boolean           | Whether the user has set a password                      |
-| Id                      | string            | ID of the user                                           |
-| LastName?               | string            | User's last name                                         |
-| LastSeen                | ISO8601 timestamp | Last time the user has used the site                     |
-| LastUpdateBenefitsGold  | boolean           | Unknown                                                  |
-| LocationLat             | double            | Latitude of the user's location                          |
-| LocationLng             | double            | Longitude of the user's location                         |
-| MaxLicenses             | integer           | Maximum amount of licenses the user has                  |
-| MyLibrary               | string            | ID of the user's My Library playlist                     |
-| PlaceName               | string            | The name of the user's location                          |
-| PlaceNameFull           | string            | The full name of the user's location                     |
-| PlayerUUID              | string            | ID of the user's player for the Streaming Widget         |
-| Pronouns?               | string            | User's pronouns                                          |
-| ProvSt?                 | string            | User's province or state                                 |
-| ProvinceState?          | string            | User's province or state                                 |
-| SaySong                 | boolean           | Allows viewers to use the !song command in chat          |
-| Score                   | ?                 | Unknown                                                  |
-| Settings                | settings object   | User's saved settings for the player                     |
-| TwoFactorId?            | string            | ID of the Authy 2FA                                      |
-| TwoFactorPendingId?     | string            | ID of the Authy 2FA that is pending verification         |
-| UpdatedAt               | ISO8601 timestamp | When the user was last updated                           |
-| Username                | string            | User's username                                          |
-
 ***
 
 # DEPRECATED/DELETED/NOT UP-TO-DATE
