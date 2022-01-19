@@ -43,7 +43,6 @@ _**(This is a WIP)**_
   - [Remove items from a playlist](https://github.com/defvs/connect-v2-docs/wiki/Playlists#remove-items-from-a-playlist)
   - [Modify a playlist item](https://github.com/defvs/connect-v2-docs/wiki/Playlists#modify-a-playlist-item)
   - [Delete a playlist](https://github.com/defvs/connect-v2-docs/wiki/Playlists#delete-a-playlist)
-  - [Download a playlist](https://github.com/defvs/connect-v2-docs/wiki/Playlists#download-a-playlist)
   - [Get playlist tile image](https://github.com/defvs/connect-v2-docs/wiki/Playlists#get-playlist-tile-image)
   - [Get playlist background image](https://github.com/defvs/connect-v2-docs/wiki/Playlists#get-playlist-background-image)
 - [Self](https://github.com/defvs/connect-v2-docs/wiki/Self)
