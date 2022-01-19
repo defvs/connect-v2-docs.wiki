@@ -84,6 +84,16 @@ Final step in adding 2FA to your account.
 
 Disable 2FA from your account.
 
+## Change notifications
+**POST** `/me/notifications`
+
+Update your email subscriptions.
+
+### JSON Params
+| Field     | Type             | Description                                                  |
+|-----------|------------------|--------------------------------------------------------------|
+| Interests | array of strings | Emails you're interested in (news, events, merch, goldPerks) |
+
 ***
 
 # DEPRECATED/DELETED/NOT UP-TO-DATE
