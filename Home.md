@@ -50,6 +50,7 @@ _**(This is a WIP)**_
 - [Me](https://github.com/defvs/connect-v2-docs/wiki/Me)
   - [Get user info](https://github.com/defvs/connect-v2-docs/wiki/Me#get-user-info)
   - [Change settings](https://github.com/defvs/connect-v2-docs/wiki/Me#change-settings)
+  - [Regenerate Streaming Widget URL](https://github.com/defvs/connect-v2-docs/wiki/Me#regenerate-streaming-widget-url)
 - [Login / Logout](https://github.com/defvs/connect-v2-docs/wiki/Log-in-out-and-session)
   - [Login](https://github.com/defvs/connect-v2-docs/wiki/Log-in-out-and-session#login-post-signin)
   - [Logout](https://github.com/defvs/connect-v2-docs/wiki/Log-in-out-and-session#logout-post-signout)
