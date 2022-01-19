@@ -20,6 +20,14 @@ Set saved player settings.
 ### JSON Params
 Partial settings object with the changes you want to make.
 
+## Regenerate Streaming Widget URL
+**POST** `/me/player-code`
+
+Regenerates the Private URL for the Streaming Widget
+
+### Response
+TODO: currently error 500
+
 ***
 
 # DEPRECATED/DELETED/NOT UP-TO-DATE
