@@ -136,33 +136,14 @@ Modification types are:
 
 Deletes a playlist. Requires authentication cookie.
 
-## Download a playlist
-**GET** `/playlist/{Playlist.Id}/download`
-
-Redirects to a downloadable zip file for the playlist. Requires a Gold membership.
-
-### Query String Params
-| Field   | Type    | Default | Description                                          |
-|---------|---------|---------|------------------------------------------------------|
-| format  | string  | N/A     | The preferred audio file format (mp3_320, flac, wav) |
-| offset? | integer | 0       | Amount of tracks to skip (Note: limit is always 100) |
-
 ## Get playlist tile image
 **GET** `/playlist/{Playlist.Id}/tile`
 
-Redirects to the tile image for the playlist.
-
-### Query String Params
-| Field  | Type    | Description                      |
-|--------|---------|--------------------------------- |
-| width? | integer | The width to resize the image to |
+Redirects to the original full resolution and quality tile image.   
+For resizing and different image formats, see [CDX](https://github.com/defvs/connect-v2-docs/wiki/CDX)
 
 ## Get playlist background image
 **GET** `/playlist/{Playlist.Id}/background`
 
-Redirects to the background image for the playlist.
-
-### Query String Params
-| Field  | Type    | Description                      |
-|--------|---------|--------------------------------- |
-| width? | integer | The width to resize the image to |
+Redirects to the original full resolution and quality background image.   
+For resizing and different image formats, see [CDX](https://github.com/defvs/connect-v2-docs/wiki/CDX)
