@@ -98,15 +98,6 @@ Update your email subscriptions.
 
 # DEPRECATED/DELETED/NOT UP-TO-DATE
 
-## User's email subscriptions: GET ``/self/subscriptions``
-
-Returns the email state and opt-ins
-
-### Result
-
-- ``optins``: email the user accepted to receive, contains multiple other keys.
-- ``status``: is the user's email verified ?
-
 ## User's socials: GET ``self/social-signins``
 
 Returns the facebook and google IDs of the user, used as a secondary way of signing in.
