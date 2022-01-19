@@ -12,6 +12,15 @@ Get information about the currently signed in user.
 | Settings | settings object | User's saved settings for the player      |
 | User     | user object     | User information                          |
 
+## Change user info
+**POST** `/me`
+
+Update your user information.
+
+### JSON Params
+Partial user object with the changes you want to make.   
+At least `Birthday`, `FirstName`, `GoogleMapsPlaceId`, `LastName` and `Pronouns` can be changed using this endpoint.
+
 ## Change settings
 **POST** `/me/settings`
 
@@ -27,6 +36,53 @@ Regenerates the Private URL for the Streaming Widget
 
 ### Response
 TODO: currently error 500
+
+## Change email
+**POST** `/me/email`
+
+Change your account email.
+
+### JSON Params
+| Field    | Type   | Description                         |
+|----------|--------|-------------------------------------|
+| NewEmail | string | The new email you want to switch to |
+
+## Change password
+**POST** `/me/password`
+
+Change your password.
+
+### JSON Params
+| Field       | Type   | Description                        |
+|-------------|--------|------------------------------------|
+| OldPassword | string | Your old password for verification |
+| NewPassword | string | Your new password                  |
+
+## Enable 2FA
+**POST** `/me/two-factor`
+
+Starts the process to enable 2FA on your account.
+
+### JSON Params
+| Field       | Type   | Description                           |
+|-------------|--------|---------------------------------------|
+| CountryCode | string | The country code of your phone number |
+| PhoneNumber | string | The rest of your phone number         |
+
+## Confirm 2FA
+**POST** `/me/two-factor/confirm`
+
+Final step in adding 2FA to your account.
+
+### JSON Params
+| Field | Type   | Description                  |
+|-------|--------|------------------------------|
+| Token | string | The token from the Authy app |
+
+## Disable 2FA
+**POST** `/me/two-factor/disable`
+
+Disable 2FA from your account.
 
 ***
 
@@ -78,77 +134,3 @@ See [User's playlists](https://github.com/defvs/connect-v2-docs/wiki/Playlists#u
 
 _(TODO: add response)_
 
-# Changing user settings
-
-## Display Name, Full Name, Location, Birthday: PUT ``/self``
-
-All fields should be sent. Only password can be left empty if not changed.
-
-### JSON Parameters
-
-- ``name``: Nickname (or Display Name)
-- ``realName``: Full Name
-- ``googleMapsPlaceId``: ID from Google Maps API of your Location
-- ``oldPassword``: old password if you plan on changing it
-- ``newPassword``: new password for user. Leave empty to NOT edit.
-- ``newPasswordConfirm``: needs to be the same as newPassword.
-- ``birthday``: ISO 8601 datetime, ``**YYYY**-**MM**-**DD**T00:00:00.00Z``
-
-### Result
-
-- ``200 OK``: Request succesful
-- ``400 Bad Request``: Missing fields, empty fields, other errors.
-
-## Prefered Download Format, Default Playlist Visibility, Licensable settings: PUT ``/self``
-
-All fields should be sent.
-
-### JSON Parameters
-
-- ``settings``: Top level object
-  - ``playlistPublicByDefault``: Boolean, should playlists be visible (public = true) by default?
-  - ``hideNonLicensableTracks``: Should unlicensable tracks be hidden from requests?
-  - ``blockNonLicensableTracks``: Should unlicensable tracks be blocked from playing?
-  - ``preferredDownloadFormat``: Prefered download format, can be ``mp3_320``, ``wav`` or ``flac``.
-
-### Result
-
-- ``200 OK``: Request succesful
-- ``400 Bad Request``: Missing fields, empty fields, other errors.
-
-# Two-Factor Auth
-
-## Enable 2FA: POST ``/self/two-factor``
-
-Starts the process to enable 2FA on your account.
-
-### JSON Parameters
-
-- ``countryCode``: The country code of your phone number (starts with a +)
-- ``number``: The rest of your phone number
-
-### Result
-
-- ``204 No Content``: Request successful
-- ``500 Internal Server Error``: Returns an Error JSON Object, see [Error](https://github.com/defvs/connect-v2-docs/wiki/Global-JSON-Objects#error-object).
-
-## Confirm 2FA: POST ``/self/two-factor/confirm``
-
-Final step in adding 2FA to your account.
-
-### JSON Parameters
-
-- ``token``: The 2FA token from your Authy app
-
-### Result
-
-- ``200 OK``: Request successful
-- ``500 Internal Server Error``: Returns an Error JSON Object, see [Error](https://github.com/defvs/connect-v2-docs/wiki/Global-JSON-Objects#error-object).
-
-## Disable 2FA: POST ``/self/two-factor/disable``
-
-Disables 2FA or cancels the setup of 2FA from your account.
-
-### Result
-
-- ``200 OK``: Request successful
