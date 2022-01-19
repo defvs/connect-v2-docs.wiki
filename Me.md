@@ -27,13 +27,20 @@ Set saved player settings.
 ### JSON Params
 Partial settings object with the changes you want to make.
 
-## Regenerate Streaming Widget URL
-**POST** `/me/player-code`
+## Get player code
+**GET** `/me/player-code`
 
-Regenerates the Private URL for the Streaming Widget
+Get the Private URL code for the Streaming Widget.
 
 ### Response
-TODO: currently error 500
+| Field      | Type   | Description                  |
+|------------|--------|------------------------------|
+| PlayerCode | string | The code for the Private URL |
+
+## Regenerate player code
+**POST** `/me/player-code`
+
+Regenerates the Private URL code for the Streaming Widget
 
 ## Change email
 **POST** `/me/email`
