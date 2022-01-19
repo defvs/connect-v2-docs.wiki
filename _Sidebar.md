@@ -17,7 +17,6 @@
   - [Get a release](https://github.com/defvs/connect-v2-docs/wiki/Releases#get-a-release)
   - [Get release cover art](https://github.com/defvs/connect-v2-docs/wiki/Releases#get-release-cover-art)
   - [Stream a track](https://github.com/defvs/connect-v2-docs/wiki/Releases#stream-a-track)
-  - [Download a release](https://github.com/defvs/connect-v2-docs/wiki/Releases#download-a-release)
   - [Download a track](https://github.com/defvs/connect-v2-docs/wiki/Releases#download-a-track)
 - [Playlists](https://github.com/defvs/connect-v2-docs/wiki/Playlists)
   - [Get user's playlists](https://github.com/defvs/connect-v2-docs/wiki/Playlists#get-users-playlists)
