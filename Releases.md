@@ -47,24 +47,32 @@ Redirects to the cover image or a fallback image. This endpoint does not fall in
 ## Stream a track
 **GET** `/release/{Release.id}/track-stream/{Track.id}`
 
-Redirects to a streamable MP3 file for the track.
-
-## Download a release
-**GET** `/release/{Release.id}/download`
-
-Redirects to a downloadable zip file for the release. Requires a Gold membership.
+Get a streamable MP3 file for the track.
 
 ### Query String Params
-| Field  | Type   | Description                                          |
-|--------|--------|------------------------------------------------------|
-| format | string | The preferred audio file format (mp3_320, flac, wav) |
+| Field      | Type    | Description                                          |
+|------------|---------|------------------------------------------------------|
+| noRedirect | boolean | Respond with the url instead of redirecting          |
+
+### Response
+Redirects to the streamable audio file.   
+If `noRedirect` is set, the response will just be a plain text url to the file.
 
 ## Download a track
 GET `/release/{Release.id}/track-download/{Track.id}`
 
-Redirects to a downloadable audio file for the track. Requires a Gold membership.
+Download the audio file of a track. Requires a Gold membership.
 
 ### Query String Params
-| Field  | Type   | Description                                          |
-|--------|--------|------------------------------------------------------|
-| format | string | The preferred audio file format (mp3_320, flac, wav) |
+| Field      | Type    | Description                                          |
+|------------|---------|------------------------------------------------------|
+| noRedirect | boolean | Respond with filename and url instead of redirecting |
+| format     | string  | The preferred audio file format (mp3_320, flac, wav) |
+
+### Response
+Redirects to the downloadable audio file.   
+If `noRedirect` is set, the following response will be given instead:
+| Field     | Type   | Description                             |
+|-----------|--------|-----------------------------------------|
+| Filename  | string | Filename for the downloaded track       |
+| SignedUrl | string | The url the file can be downloaded from |
