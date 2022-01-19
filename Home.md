@@ -59,6 +59,7 @@ _**(This is a WIP)**_
   - [Enable 2FA](https://github.com/defvs/connect-v2-docs/wiki/Me#enable-2fa)
   - [Confirm 2FA](https://github.com/defvs/connect-v2-docs/wiki/Me#confirm-2fa)
   - [Disable 2FA](https://github.com/defvs/connect-v2-docs/wiki/Me#disable-2fa)
+  - [Change notifications](https://github.com/defvs/connect-v2-docs/wiki/Me#change-notifications)
 - [Login / Logout](https://github.com/defvs/connect-v2-docs/wiki/Log-in-out-and-session)
   - [Login](https://github.com/defvs/connect-v2-docs/wiki/Log-in-out-and-session#login-post-signin)
   - [Logout](https://github.com/defvs/connect-v2-docs/wiki/Log-in-out-and-session#logout-post-signout)
