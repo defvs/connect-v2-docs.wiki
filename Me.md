@@ -1,7 +1,7 @@
 # Endpoint: ``/me``
 
 ## Get user info
-GET `/me`
+**GET** `/me`
 
 Get information about the currently signed in user.
 
@@ -13,7 +13,7 @@ Get information about the currently signed in user.
 | User     | user object     | User information                          |
 
 ## Change settings
-POST `/me/settings`
+**POST** `/me/settings`
 
 Set saved player settings.
 
