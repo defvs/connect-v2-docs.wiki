@@ -37,12 +37,9 @@ Browse and search releases.
 ## Get release cover art
 **GET** `https://www.monstercat.com/release/{Release.CatalogId}/cover`
 
-Redirects to the cover image or a fallback image. This endpoint does not fall into the usual base url.
-
-### Query String Params
-| Field  | Type    | Default | Description                      |
-|--------|---------|---------|--------------------------------- |
-| width? | integer | 512     | The width to resize the image to |
+**This endpoint is not under the usual base url!**   
+Redirects to the original full resolution and quality cover image.   
+For resizing and different image formats, see [CDX](https://github.com/defvs/connect-v2-docs/wiki/CDX)
 
 ## Stream a track
 **GET** `/release/{Release.id}/track-stream/{Track.id}`
