@@ -15,6 +15,8 @@ _**(This is a WIP)**_
 
 ## Table of contents
 
+**Note:** The base URL of the API is `https://www.monstercat.com/api/` or `https://player.monstercat.app/api/`. All paths in this doc are relative to that URL (unless noted otherwise).
+
 - [Home](https://github.com/defvs/connect-v2-docs/wiki)
 - [Global objects](https://github.com/defvs/connect-v2-docs/wiki/Global-JSON-Objects)
   - [Artist](https://github.com/defvs/connect-v2-docs/wiki/Global-JSON-Objects#artist-object)
@@ -63,8 +65,6 @@ _**(This is a WIP)**_
   - [2FA](https://github.com/defvs/connect-v2-docs/wiki/Log-in-out-and-session#2fa-login--i-need-a-tester-for-this-i-do-not-have-2fa)
 - [CDX](https://github.com/defvs/connect-v2-docs/wiki/CDX)
 - TODO
-
-**Note:** The baseURL of the API is `https://www.monstercat.com/api/`. All paths in this doc are relative to that URL (unless noted otherwise).
 
 ## API Wrappers
 
