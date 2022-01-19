@@ -8,6 +8,8 @@
   - [Playlist Item](https://github.com/defvs/connect-v2-docs/wiki/Global-JSON-Objects#playlist-item-object)
   - [Release](https://github.com/defvs/connect-v2-docs/wiki/Global-JSON-Objects#release-object)
   - [Track](https://github.com/defvs/connect-v2-docs/wiki/Global-JSON-Objects#track-object)
+  - [Settings](https://github.com/defvs/connect-v2-docs/wiki/Global-JSON-Objects#settings-object)
+  - [User](https://github.com/defvs/connect-v2-docs/wiki/Global-JSON-Objects#user-object)
   - [Error](https://github.com/defvs/connect-v2-docs/wiki/Global-JSON-Objects#error-object)
 - [Catalog](https://github.com/defvs/connect-v2-docs/wiki/Catalog)
   - [Browse Catalog](https://github.com/defvs/connect-v2-docs/wiki/Catalog#browse-catalog)
