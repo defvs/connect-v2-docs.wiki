@@ -161,3 +161,8 @@ Release a claim from a youtube video.
 |---------|--------|---------------------------------------|
 | VideoId | string | ID or URL to the video with the claim |
 
+## Generate discount code
+**POST** `/me/benefits/shop-code`
+
+Generates a merch discount code. The code can only be seen on the [Shop Discounts](https://www.monstercat.com/settings/shop-discounts) page.
+
