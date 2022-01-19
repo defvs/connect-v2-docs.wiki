@@ -49,6 +49,7 @@ _**(This is a WIP)**_
   - [Get playlist background image](https://github.com/defvs/connect-v2-docs/wiki/Playlists#get-playlist-background-image)
 - [Me](https://github.com/defvs/connect-v2-docs/wiki/Me)
   - [Get user info](https://github.com/defvs/connect-v2-docs/wiki/Me#get-user-info)
+  - [Change settings](https://github.com/defvs/connect-v2-docs/wiki/Me#change-settings)
 - [Login / Logout](https://github.com/defvs/connect-v2-docs/wiki/Log-in-out-and-session)
   - [Login](https://github.com/defvs/connect-v2-docs/wiki/Log-in-out-and-session#login-post-signin)
   - [Logout](https://github.com/defvs/connect-v2-docs/wiki/Log-in-out-and-session#logout-post-signout)
