@@ -1,5 +1,3 @@
-# Endpoint: ``/me``
-
 ## Get user info
 **GET** `/me`
 
@@ -94,44 +92,72 @@ Update your email subscriptions.
 |-----------|------------------|--------------------------------------------------------------|
 | Interests | array of strings | Emails you're interested in (news, events, merch, goldPerks) |
 
-***
+## Get licenses
+**GET** `/self/licenses`
 
-# DEPRECATED/DELETED/NOT UP-TO-DATE
+Get creator licenses.
 
-## User's socials: GET ``self/social-signins``
+### Response
+| Field           | Type                     | Description                                |
+|-----------------|--------------------------|--------------------------------------------|
+| Licenses        | object                   | Object with the results                    |
+| Licenses.Data   | array of license objects | The results of the query                   |
+| Licenses.Limit  | integer                  | The limit used                             |
+| Licenses.Offset | integer                  | The offset used                            |
+| Licenses.Total  | integer                  | The total amount of results for the search |
 
-Returns the facebook and google IDs of the user, used as a secondary way of signing in.
+#### License object
+| Field                         | Type              | Description                               |
+|-------------------------------|-------------------|-------------------------------------------|
+| ActiveTimes                   | array of objects  | List of times when license was active     |
+| ActiveTimes[].CreatedAt       | ISO8601 timestamp | When the license was created              |
+| ActiveTimes[].Finish          | ISO8601 timestamp | When the license ran out                  |
+| ActiveTimes[].GoldTimeRangeId | string            | ID of the gold time range                 |
+| ActiveTimes[].Id              | string            | ID of this time range                     |
+| ActiveTimes[].LicenseId       | string            | ID of the license                         |
+| ActiveTimes[].Source          | string            | The source of this license                |
+| ActiveTimes[].Start           | string            | When the license started                  |
+| Archived                      | boolean           | Has the license been archived             |
+| CreatedAt                     | ISO8601 timestamp | When the license was created              |
+| Free                          | boolean           | Whether the license is free               |
+| FreeAt                        | ISO8601 timestamp | When the license became free              |
+| FreeReason                    | string            | Reason for the license being free         |
+| HasActivePeriod               | boolean           | Whether the license is currently active   |
+| Id                            | string            | ID of the license                         |
+| Identity                      | string            | Channel ID for the license                |
+| Invalid                       | boolean           | Whether the license is invalid            |
+| LastSync                      | ISO8601 timestamp | The last time the license was synced      |
+| Notes?                        | string            | Notes on the license                      |
+| OauthId                       | string            | ID of the oauth integration               |
+| Sanitized                     | boolean           | Whether the Channel ID has been sanitized |
+| ScheduledSync                 | ISO8601 timestamp | The next sync scheduled to happen         |
+| State                         | string            | The state of the license                  |
+| SyncFailures                  | integer           | Amount of times syncing has failed        |
+| SyncState                     | string            | The state of syncing                      |
+| UpdatedAt                     | ISO8601 timestamp | The last time the license was updated     |
+| UserArchived                  | boolean           | Whether the user has been archived        |
+| UserEmail                     | string            | The owning user's email                   |
+| UserId                        | string            | The ID of the owning user                 |
+| Vendor                        | string            | YouTube or Twitch                         |
+| Whitelisted                   | ?boolean          | Whether the channel has been whitelisted  |
+| YouTubeStatsDate              | ISO8601 timestamp | When the YouTube stats were updated       |
+| YouTubeSubscribers            | integer           | Subscribers the channel has               |
+| YouTubeTitle                  | string            | YouTube channel name                      |
+| YouTubeUrl                    | string            | URL of the YouTube channel                |
+| YouTubeViews                  | integer           | Views the channel has                     |
 
-## User's gold benefits: GET ``/self/benefits-info``
+## Remove license
+**POST** `/self/license/{License.Id}/delete`
 
-Returns info about gold discount on Merch shop, as well as accrued time as gold member.
+Deletes a creator license.
 
-## User's whitelisted channels (aka content creator licenses): GET ``/self/whitelists``
+## Remove video claims
+**POST** `/me/remove-claims`
 
-Returns channels whitelisted for use with the gold licensing.
+Release a claim from a youtube video.
 
-## Add new whitelisted channel: POST ``/self/whitelist``
-
-Adds a new channel to the user's whitelisted list.
-
-### JSON Parameters
-
-- ``category``: Must be ``other`` or license isn't valid with gold.
-- ``confirm``: Must be true, confirms you are the owner of the channel
-- ``identity``: channel ID
-- ``vendor``: Platform, can be ``YouTube``, ``Twitch``, ``Mixer``
-
-### Possible responses
-
-200 OK: Channel has been added succesfully
-
-400 Bad Request: accompanied with error JSON (see above), in case license is duplicate or invalid.
-
-## User's playlists: GET ``/self/playlists``
-
-See [User's playlists](https://github.com/defvs/connect-v2-docs/wiki/Playlists#users-playlists-get-selfplaylists)
-
-## Current session info: GET ``/self/session``
-
-_(TODO: add response)_
+### JSON Params
+| Field   | Type   | Description                           |
+|---------|--------|---------------------------------------|
+| VideoId | string | ID or URL to the video with the claim |
 
