@@ -109,6 +109,8 @@
 | StreamerMode?           | boolean | Shortcut to set both creator safe mode settings at once            |
 | PlaylistPublicDefault   | boolean | Make new playlists public by default                               |
 | PreferredFormat         | string  | Format used to download tracks                                     |
+| SaySong?                | boolean | Allows viewers to use the !song command in chat                    |
+| AutoSaySong?            | boolean | Automatically display the currently playing song in chat           |
 
 # User object
 | Field                   | Type              | Description                                              |
