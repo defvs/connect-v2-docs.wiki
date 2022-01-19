@@ -106,6 +106,7 @@
 | AutoEnableStreamerMode  | boolean | Automatically enable creator safe mode when streaming (Streamlabs) |
 | BlockUnlicensableTracks | boolean | Block unlicensable tracks from playing (creator safe mode)         |
 | HideUnlicensableTracks  | boolean | Hide unlicensable tracks from view (creator safe mode)             |
+| StreamerMode?           | boolean | Shortcut to set both creator safe mode settings at once            |
 | PlaylistPublicDefault   | boolean | Make new playlists public by default                               |
 | PreferredFormat         | string  | Format used to download tracks                                     |
 
