@@ -15,7 +15,8 @@ _**(This is a WIP)**_
 
 ## Table of contents
 
-**Note:** The base URL of the API is `https://www.monstercat.com/api/` or `https://player.monstercat.app/api/`. All paths in this doc are relative to that URL (unless noted otherwise).
+**Note:** The base URL of the API is `https://player.monstercat.app/api/`. All paths in this doc are relative to that URL (unless noted otherwise).
+(Some endpoints but not all are also available from `https://www.monstercat.com/api/`)
 
 - [Home](https://github.com/defvs/connect-v2-docs/wiki)
 - [Global objects](https://github.com/defvs/connect-v2-docs/wiki/Global-JSON-Objects)
