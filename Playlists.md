@@ -88,26 +88,6 @@ A partial playlist object with the fields you want to replace (such as `Title` a
 ### Response
 The modified playlist object
 
-## Add items to a playlist
-**POST** `/playlist/{Playlist.Id}/add`
-
-Adds tracks to the playlist. Requires authentication cookie.
-
-### JSON Params
-| Field | Type                           | Description                     |
-|-------|--------------------------------|---------------------------------|
-| Items | array of playlist item objects | The items to add to a playlist  |
-
-## Remove items from a playlist
-**POST** `/playlist/{Playlist.Id}/remove`
-
-Removes tracks from a playlist. Requires authentication cookie.
-
-### JSON Params
-| Field | Type                           | Description                          |
-|-------|--------------------------------|--------------------------------------|
-| Items | array of playlist item objects | The items to remove from a playlist  |
-
 ## Modify a playlist item
 **POST** `/playlist/{Playlist.Id}/modify-item`
 
@@ -130,6 +110,25 @@ Modification types are:
 |---------|----------------------|--------------------------------------------------------|
 | MoveTo? | integer              | The index to move the item to when using the `to` type |
 | Record  | playlist item object | The item to modify                                     |
+
+## Modify multiple playlist items
+**POST** `/playlist/{Playlist.Id}/modify-items`
+
+Used to reorder tracks. Requires authentication cookie.
+
+### Query String Params
+| Field | Type   | Description              |
+|-------|--------|--------------------------|
+| type  | string | The type of modification |
+
+Modification types are:
+- `add` - adds items
+- `remove` - removes items
+
+### JSON Params
+| Field    | Type                           | Description         |
+|----------|--------------------------------|---------------------|
+| Records  | array of playlist item objects | The items to modify |
 
 ## Delete a playlist
 **POST** `/playlist/{Playlist.Id}/delete`
