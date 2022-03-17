@@ -36,12 +36,12 @@
 | UserId           | string            | The ID of the user who owns the playlist |
 
 # Playlist Item Object
-| Field       | Type    | Description                                 |
-|-------------|---------|---------------------------------------------|
-| PlaylistId? | string  | The ID of the playlist this item belongs to |
-| ReleaseId   | string  | The ID of the release the track belongs to  |
-| Sort?       | integer | The index of the item in the playlist       |
-| TrackId     | string  | The ID of the track this item refers to     |
+| Field      | Type    | Description                                 |
+|------------|---------|---------------------------------------------|
+| PlaylistId | string  | The ID of the playlist this item belongs to |
+| ReleaseId  | string  | The ID of the release the track belongs to  |
+| Sort       | integer | The index of the item in the playlist       |
+| TrackId    | string  | The ID of the track this item refers to     |
 
 # Release Object
 | Field           | Type                  | Description                                            |
