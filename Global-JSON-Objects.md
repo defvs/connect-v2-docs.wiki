@@ -44,37 +44,37 @@
 | TrackId    | string  | The ID of the track this item refers to     |
 
 # Release Object
-| Field                 | Type                           | Description                                             |
-|-----------------------|--------------------------------|---------------------------------------------------------|
-| AlbumNotes?           | string                         | Notes for the album (unused?)                           |
-| Artists?              | ?array of track artist objects | Artists for the release                                 |
-| ArtistsTitle          | string                         | Human readable artists string                           |
-| BrandId?              | integer                        | The ID of the brand the release belongs to              |
-| BrandTitle?           | string                         | Human readable name of the brand the release belongs to |
-| CatalogId             | string                         | The catalog ID of the release                           |
-| CopyrightPLine?       | string                         | Notice of sound recording copyright (℗)                 |
-| Description           | string                         | Description of the release                              |
-| Downloadable?         | boolean                        | Whether the release can be downloaded with Gold         |
-| FeaturedArtistsTitle? | string                         | Human readable featured artists (unused?)               |
-| GRid?                 | string                         | The GRid code of the release                            |
-| GenrePrimary?         | string                         | Primary genre of the release                            |
-| GenreSecondary?       | string                         | The subgenre of the release                             |
-| Id                    | string                         | The unique ID of the release                            |
-| InEarlyAccess?        | boolean                        | Whether the release is currently in Gold Early Access   |
-| Links?                | ?array of link objects         | Links on this release                                   |
-| PrereleaseDate?       | ?ISO8601 timestamp             | The pre-release date                                    |
-| PresaveDate?          | ?ISO8601 timestamp             | The date when the release went up for presave           |
-| ReleaseDate           | ISO8601 timestamp              | The release date                                        |
-| ReleaseDateTimezone   | string                         | Timezone identifier for the release date                |
-| SpotifyId?            | ?string                        | The spotify id for the release (see Links instead)      |
-| Streamable?           | boolean                        | Whether the release can be streamed on the site/player  |
-| Tags?                 | ?array of strings              | The tags of the release                                 |
-| Title                 | string                         | The title of the release                                |
-| Tracks?               | null                           | Tracks in the release (unused)                          |
-| Type                  | string                         | The type of the release (Single, EP, Album, etc)        |
-| UPC?                  | string                         | The UPC code of the release                             |
-| Version               | string                         | The version of the release (shown in parentheses)       |
-| YoutubeUrl?           | ?string                        | The youtube video for the release (see Links instead)   |
+| Field                 | Type                             | Description                                             |
+|-----------------------|----------------------------------|---------------------------------------------------------|
+| AlbumNotes?           | string                           | Notes for the album (unused?)                           |
+| Artists?              | ?array of release artist objects | Artists for the release                                 |
+| ArtistsTitle          | string                           | Human readable artists string                           |
+| BrandId?              | integer                          | The ID of the brand the release belongs to              |
+| BrandTitle?           | string                           | Human readable name of the brand the release belongs to |
+| CatalogId             | string                           | The catalog ID of the release                           |
+| CopyrightPLine?       | string                           | Notice of sound recording copyright (℗)                 |
+| Description           | string                           | Description of the release                              |
+| Downloadable?         | boolean                          | Whether the release can be downloaded with Gold         |
+| FeaturedArtistsTitle? | string                           | Human readable featured artists (unused?)               |
+| GRid?                 | string                           | The GRid code of the release                            |
+| GenrePrimary?         | string                           | Primary genre of the release                            |
+| GenreSecondary?       | string                           | The subgenre of the release                             |
+| Id                    | string                           | The unique ID of the release                            |
+| InEarlyAccess?        | boolean                          | Whether the release is currently in Gold Early Access   |
+| Links?                | ?array of link objects           | Links on this release                                   |
+| PrereleaseDate?       | ?ISO8601 timestamp               | The pre-release date                                    |
+| PresaveDate?          | ?ISO8601 timestamp               | The date when the release went up for presave           |
+| ReleaseDate           | ISO8601 timestamp                | The release date                                        |
+| ReleaseDateTimezone   | string                           | Timezone identifier for the release date                |
+| SpotifyId?            | ?string                          | The spotify id for the release (see Links instead)      |
+| Streamable?           | boolean                          | Whether the release can be streamed on the site/player  |
+| Tags?                 | ?array of strings                | The tags of the release                                 |
+| Title                 | string                           | The title of the release                                |
+| Tracks?               | null                             | Tracks in the release (unused)                          |
+| Type                  | string                           | The type of the release (Single, EP, Album, etc)        |
+| UPC?                  | string                           | The UPC code of the release                             |
+| Version               | string                           | The version of the release (shown in parentheses)       |
+| YoutubeUrl?           | ?string                          | The youtube video for the release (see Links instead)   |
 
 # Track Object
 | Field           | Type                          | Description                                                 |
@@ -102,12 +102,26 @@
 | TrackNumber     | integer                       | The track number of the track in a release                  |
 | Version         | string                        | The version of the track (shown in parentheses)             |
 
+# Release Artist Object
+| Field         | Type    | Description                                  |
+|---------------|---------|----------------------------------------------|
+| ArtistId      | string  | Artist's unique id                           |
+| ArtistNumber  | integer | Artist's order in release credit             |
+| Name          | string  | Artist's name                                |
+| ProfileFileId | string  | ID of the profile image asset                |
+| Platform      | string  | Artist platform?                             |
+| Public        | boolean | Whether the artist's profile page is public  |
+| ReleaseId     | string  | ID of the release this artist is linked to   |
+| Role          | string  | Artist's role in the release                 |
+| URI           | string  | Public url slug to the artist's profile page |
+
 # Track Artist Object
 | Field           | Type    | Description                                  |
 |-----------------|---------|----------------------------------------------|
 | CatalogRecordId | string  | ID of the track this artist is linked to     |
 | Id              | string  | Artist's unique id                           |
 | Name            | string  | Artist's name                                |
+| ProfileFileId   | string  | ID of the profile image asset                |
 | Public          | boolean | Whether the artist's profile page is public  |
 | Role            | string  | Artist's role in the release                 |
 | URI             | string  | Public url slug to the artist's profile page |
