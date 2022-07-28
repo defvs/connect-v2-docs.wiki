@@ -46,7 +46,7 @@
 # Release Object
 | Field                 | Type                             | Description                                             |
 |-----------------------|----------------------------------|---------------------------------------------------------|
-| AlbumNotes?           | string                           | Notes for the album (unused?)                           |
+| AlbumNotes?           | string                           | Liner Notes for the release                             |
 | Artists?              | ?array of release artist objects | Artists for the release                                 |
 | ArtistsTitle          | string                           | Human readable artists string                           |
 | BrandId?              | integer                          | The ID of the brand the release belongs to              |
@@ -56,7 +56,7 @@
 | Description           | string                           | Description of the release                              |
 | Downloadable?         | boolean                          | Whether the release can be downloaded with Gold         |
 | FeaturedArtistsTitle? | string                           | Human readable featured artists (unused?)               |
-| GRid?                 | string                           | The GRid code of the release                            |
+| GRid?                 | string                           | The Global Release Identifier of the release            |
 | GenrePrimary?         | string                           | Primary genre of the release                            |
 | GenreSecondary?       | string                           | The subgenre of the release                             |
 | Id                    | string                           | The unique ID of the release                            |
@@ -72,7 +72,7 @@
 | Title                 | string                           | The title of the release                                |
 | Tracks?               | null                             | Tracks in the release (unused)                          |
 | Type                  | string                           | The type of the release (Single, EP, Album, etc)        |
-| UPC?                  | string                           | The UPC code of the release                             |
+| UPC?                  | string                           | The Universal Product Code code of the release          |
 | Version               | string                           | The version of the release (shown in parentheses)       |
 | YoutubeUrl?           | ?string                          | The youtube video for the release (see Links instead)   |
 
