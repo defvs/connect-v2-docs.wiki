@@ -91,7 +91,7 @@
 | Explicit        | boolean                       | Whether the track is explicit                               |
 | GenrePrimary    | string                        | Primary genre of the track                                  |
 | GenreSecondary  | string                        | The subgenre of the track                                   |
-| ISRC            | string                        | The ISRC code of the track                                  |
+| ISRC            | string                        | The International Standard Recording Code of the track      |
 | Id              | string                        | The unique ID of the track                                  |
 | InEarlyAccess   | boolean                       | Whether the track is currently in Gold Early Access         |
 | PlaylistSort?   | integer                       | The index of the track in a playlist                        |
