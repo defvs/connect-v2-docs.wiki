@@ -187,6 +187,9 @@
 | Username                | string            | User's username                                          |
 
 # Error object
-
-- ``message``: simplified error message
-- ``name``: User readable error
+| Field      | Type    | Description                                                |
+|------------|---------|------------------------------------------------------------|
+| Errors     | null    | There are currently no known cases where this is populated |
+| Message    | string  | Error message                                              |
+| Name       | string  | Name of the error                                          |
+| StatusCode | integer | HTTP status code for the error                             |
