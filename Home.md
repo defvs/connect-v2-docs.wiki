@@ -28,6 +28,7 @@ _**(This is a WIP)**_
 - [Catalog](https://github.com/defvs/connect-v2-docs/wiki/Catalog)
   - [Browse Catalog](https://github.com/defvs/connect-v2-docs/wiki/Catalog#browse-catalog)
   - [Get Catalog filters](https://github.com/defvs/connect-v2-docs/wiki/Catalog#get-catalog-filters)
+  - [Get latest releases](https://github.com/defvs/connect-v2-docs/wiki/Catalog#get-latest-releases)
 - [Releases](https://github.com/defvs/connect-v2-docs/wiki/Releases)
   - [Browse releases](https://github.com/defvs/connect-v2-docs/wiki/Releases#browse-releases)
   - [Get a release](https://github.com/defvs/connect-v2-docs/wiki/Releases#get-a-release)
