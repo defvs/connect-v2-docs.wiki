@@ -1,16 +1,26 @@
 # Artist Object
-| Field             | Type                  | Description                                          |
-|-------------------|-----------------------|------------------------------------------------------|
-| About             | string                | Artist's about section for their page                |
-| FeaturedReleaseId | string                | ID of artist's featured release                      |
-| FeaturedVideoURL  | string                | URL to artist's featured video                       |
-| Id                | string                | Artist's unique id                                   |
-| ImagePositionX    | integer               | Use currently unknown                                |
-| ImagePositionY    | integer               | Use currently unknown                                |
-| Links             | array of link objects | Links to the artist's socials                        |
-| Name              | string                | Artist's name                                        |
-| URI               | string                | Public url slug to the artist's profile page         |
-| Years             | array of integers     | Years when the artist has released on Monstercat     |
+| Field                      | Type                  | Description                                      |
+|----------------------------|-----------------------|--------------------------------------------------|
+| ActiveYears                | array of integers     | Years when the artist has released on Monstercat |
+| Details.About              | string                | The artist's bio                                 |
+| Details.Bookings           | string                | Details about artist's bookings                  |
+| Details.ManagementDetails  | string                | Details about artist's management                |
+| FeaturedReleaseCoverFileId | ?string               | File ID for the cover of the featured release    |
+| FeaturedReleaseId          | ?string               | ID of artist's featured release                  |
+| FeaturedVideoURL           | ?string               | URL to artist's featured video                   |
+| Id                         | string                | Artist's unique id                               |
+| LandscapeFileId            | ?string               | File ID for landscape                            |
+| Links                      | array of link objects | Links to the artist's socials                    |
+| LogoFileId                 | ?string               | File ID for logo                                 |
+| Name                       | string                | Artist's name                                    |
+| PortraitFileId             | ?string               | File ID for portrait                             |
+| ProfileFileId              | ?string               | File ID for artist profile picture               |
+| Public                     | boolean               | Whether the artist's profile page is public      |
+| ShowEvent                  | boolean               | Whether events should be shown                   |
+| SquareFileId               | ?string               | File ID for square                               |
+| Tags                       | array of strings      | The tags for the artist                          |
+| URI                        | string                | Public url slug to the artist's profile page     |
+
 
 # Link Object
 | Field    | Type   | Description                     |
