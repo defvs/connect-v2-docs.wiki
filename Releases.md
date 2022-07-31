@@ -42,7 +42,7 @@ Redirects to the original full resolution and quality cover image.
 For resizing and different image formats, see [CDX](https://github.com/defvs/connect-v2-docs/wiki/CDX)
 
 ## Stream a track
-**GET** `/release/{Release.id}/track-stream/{Track.id}`
+**GET** `/release/{Release.Id}/track-stream/{Track.Id}`
 
 Get a streamable MP3 file for the track.
 
@@ -56,7 +56,7 @@ Redirects to the streamable audio file.
 If `noRedirect` is set, the response will just be a plain text url to the file.
 
 ## Download a track
-GET `/release/{Release.id}/track-download/{Track.id}`
+GET `/release/{Release.Id}/track-download/{Track.Id}`
 
 Download the audio file of a track. Requires a Gold membership.
 
@@ -73,3 +73,16 @@ If `noRedirect` is set, the following response will be given instead:
 |-----------|--------|-----------------------------------------|
 | Filename  | string | Filename for the downloaded track       |
 | SignedUrl | string | The url the file can be downloaded from |
+
+## Get related releases
+**GET** `/related-releases/{Release.Id}`
+
+Gets some releases from the same artists.
+
+### Response
+| Field  | Type                     | Description                                |
+|--------|--------------------------|--------------------------------------------|
+| Data   | array of release objects | The results of the query                   |
+| Limit  | integer                  | The limit used                             |
+| Offset | integer                  | The offset used                            |
+| Total  | integer                  | The total amount of results for the search |
