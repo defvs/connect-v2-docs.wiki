@@ -63,10 +63,10 @@ Change your password.
 | OldPassword | string | Your old password for verification |
 | NewPassword | string | Your new password                  |
 
-## Enable 2FA
+## Enable SMS 2FA (deprecated)
 **POST** `/me/two-factor`
 
-Starts the process to enable 2FA on your account.
+Starts the process to enable SMS 2FA on your account.
 
 ### JSON Params
 | Field       | Type   | Description                           |
@@ -74,20 +74,60 @@ Starts the process to enable 2FA on your account.
 | CountryCode | string | The country code of your phone number |
 | PhoneNumber | string | The rest of your phone number         |
 
-## Confirm 2FA
+## Confirm SMS 2FA (deprecated)
 **POST** `/me/two-factor/confirm`
 
-Final step in adding 2FA to your account.
+Final step in adding SMS 2FA to your account.
 
 ### JSON Params
-| Field | Type   | Description                  |
-|-------|--------|------------------------------|
-| Token | string | The token from the Authy app |
+| Field | Type   | Description                                  |
+|-------|--------|----------------------------------------------|
+| Token | string | The token from the Authy app or text message |
 
-## Disable 2FA
+## Disable SMS 2FA (deprecated)
 **POST** `/me/two-factor/disable`
 
-Disable 2FA from your account.
+Disables SMS 2FA from your account.
+
+## Enable TOTP 2FA
+**POST** `/me/two-factor/enable-totp`
+
+Enables TOTP 2FA
+
+### Response
+`204 No Content`
+
+## Get TOTP QR Code
+**GET** `/me/two-factor/totp-qr`
+
+Get the QR code for setting up the authenticator app
+
+### Response
+A PNG image of the QR Code
+
+## Disable TOTP 2FA
+**POST** `/me/two-factor/disable-totp`
+
+Disables TOTP 2FA
+
+### Response
+`204 No Content`
+
+## Enable Email 2FA
+**POST** `/me/two-factor/enable-email`
+
+Enables Email 2FA
+
+### Response
+`204 No Content`
+
+## Disable Email 2FA
+**POST** `/me/two-factor/disable-email`
+
+Disables Email 2FA
+
+### Response
+`204 No Content`
 
 ## Change notifications
 **POST** `/me/notifications`
