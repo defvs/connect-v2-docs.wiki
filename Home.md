@@ -66,7 +66,7 @@ _**(This is a WIP)**_
   - [Disable SMS 2FA (deprecated)](https://github.com/defvs/connect-v2-docs/wiki/Me#disable-sms-2fa-deprecated)
   - [Enable TOTP 2FA](https://github.com/defvs/connect-v2-docs/wiki/Me#enable-totp-2fa)
   - [Get TOTP QR Code](https://github.com/defvs/connect-v2-docs/wiki/Me#get-totp-qr-code)
-　- [Disable TOTP 2FA](https://github.com/defvs/connect-v2-docs/wiki/Me#disable-totp-2fa)
+  - [Disable TOTP 2FA](https://github.com/defvs/connect-v2-docs/wiki/Me#disable-totp-2fa)
   - [Enable Email 2FA](https://github.com/defvs/connect-v2-docs/wiki/Me#enable-email-2fa)
   - [Disable Email 2FA](https://github.com/defvs/connect-v2-docs/wiki/Me#disable-email-2fa)
   - [Change notifications](https://github.com/defvs/connect-v2-docs/wiki/Me#change-notifications)
