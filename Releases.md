@@ -74,6 +74,19 @@ If `noRedirect` is set, the following response will be given instead:
 | Filename  | string | Filename for the downloaded track       |
 | SignedUrl | string | The url the file can be downloaded from |
 
+## Download an extended mix
+GET `/file/{File.Id}/open`
+
+Download the extended mix for a track. Requires a Gold membership.
+
+### Query String Params
+| Field    | Type    | Description                                        |
+|----------|---------|----------------------------------------------------|
+| download | boolean | Sets appropriate headers to download with filename |
+
+### Response
+Redirects to the downloadable audio file.   
+
 ## Get related releases
 **GET** `/related-releases/{Release.Id}`
 
