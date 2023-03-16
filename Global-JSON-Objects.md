@@ -99,6 +99,7 @@
 | Downloadable    | boolean                       | Whether the track can be downloaded with Gold               |
 | Duration        | integer                       | The duration of the track in seconds                        |
 | Explicit        | boolean                       | Whether the track is explicit                               |
+| File?           | file object                   | A file associated with the track. Used for extended mixes   |
 | GenrePrimary    | string                        | Primary genre of the track                                  |
 | GenreSecondary  | string                        | The subgenre of the track                                   |
 | ISRC            | string                        | The International Standard Recording Code of the track      |
@@ -195,6 +196,21 @@
 | TwoFactorPendingId?     | string            | ID of the Authy 2FA that is pending verification         |
 | UpdatedAt               | ISO8601 timestamp | When the user was last updated                           |
 | Username                | string            | User's username                                          |
+
+# File object
+| Field       | Type              | Description                                   |
+|-------------|-------------------|-----------------------------------------------|
+| CreatedAt   | ISO8601 timestamp | When the file was created                     |
+| Deleted     | boolean           | Whether the file has been deleted             |
+| Filename    | string            | Name of the file                              |
+| Filepath    | string            | Path to the file                              |
+| Id          | string            | ID of the file                                |
+| LastAction  | string            | The last action that was performed            |
+| LastMessage | string            | Message associated with the last action       |
+| LastStatus  | string            | The status of the last action                 |
+| LastUser    | string            | ID of the User that performed the last action |
+| MimeType    | string            | MIME type of the file                         |
+| Statuses    | null              | Unknown                                       |
 
 # Error object
 | Field      | Type    | Description                                                |
