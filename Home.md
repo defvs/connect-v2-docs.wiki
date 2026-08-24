@@ -1,3 +1,9 @@
+# ⚠️ Monstercat Gold is now SoundScout
+Some of the endpoints here may still available on the monstercat.com domain but the player has been replaced.    
+Documentation for the new API is being worked on [here](https://tonkku107.github.io/soundscout-api-docs/).
+
+---
+
 # Monstercat API Documentation
 ## Not endorsed by Monstercat; community-driven.
 
